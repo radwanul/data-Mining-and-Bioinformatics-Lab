@@ -1,0 +1,38 @@
+LOCUS       Human_PRNP_query_partial_sequence annotations           30-NOV-2026
+UNIMARK     Human_PRNP_query_partial_sequence annotations
+FEATURES             Location/Qualifiers
+     misc_feature    1..226
+                     /bit-score="335.495"
+                     /score=859
+                     /E-value="4.64205e-122"
+                     /hit-from=1
+                     /hit-to=224
+                     /source_frame="direct"
+                     /gaps="2/226 (0.885%)"
+                     /identities="203/226 (89.82%)"
+                     /identity_percent="89.823"
+                     /subj_seq="MANLGYWLLALFVTMWTDVGLCKKRPKPGGWNTGGSRYPGQGSPGGNRYPPQGGT-WGQPHGGGWGQPHGGSWGQPHGGSWGQPHGGGWGQGGGTHNQWNKPSKPKTNFKHVAGAAAAGAVVGGLGGYMLGSAMSRPMIHFGNDWEDRYYRENMYRYPNQVYYRPVDQYSNQNNFVHDCVNITIKQHTV-TTTKGENFTETDVKMMERVVEQMCVTQYQKESQAYY"
+                     /cigar="55X1I133X1I36X"
+                     /id="gnl|BL_ORD_ID|0"
+                     /def="Mouse_PRNP_Q9QYT9_UniProt"
+                     /accession=0
+                     /ugene_name="blast\ result"
+                     /ugene_group="misc_feature"
+     misc_feature    2..230
+                     /bit-score="305.064"
+                     /score=780
+                     /E-value="5.04989e-110"
+                     /hit-from=4
+                     /hit-to=233
+                     /source_frame="direct"
+                     /gaps="1/230 (0.4348%)"
+                     /identities="205/230 (89.13%)"
+                     /identity_percent="89.1304"
+                     /subj_seq="SHIGSWILVLFVAMWSDVGLCKKRPKPGGGWNTGGSRYPGQGSPGGNRYPPQGGGGWGQPHGGGWGQPHGGGWGQPHGGGWGQPHGGGGWGQGGSHSQWNKPSKPKTNMKHVAGAAAAGAVVGGLGGYMLGSAMSRPLIHFGNDYEDRYYRENMYRYPNQVYYRPVDRYSNQNNFVHDCVNITVKQHTVTTTTKGENFTETDIKIMERVVEQMCITQYQRESQAYYQRGA"
+                     /cigar="29X1D200X"
+                     /id="gnl|BL_ORD_ID|1"
+                     /def="Sheep_PRNP_P23907_UniProt"
+                     /accession=1
+                     /ugene_name="blast\ result"
+                     /ugene_group="misc_feature"
+//

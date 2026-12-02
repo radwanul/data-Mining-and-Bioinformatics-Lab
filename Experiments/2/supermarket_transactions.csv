@@ -1,0 +1,5363 @@
+Transaction_Id,Item_Description
+1,pastry
+1,tropical fruit
+1,flour
+1,coffee
+1,yogurt
+1,pip fruit
+1,whole milk
+1,soda
+2,rolls/buns
+2,chocolate
+2,other vegetables
+2,tropical fruit
+2,canned beer
+2,yogurt
+2,whole milk
+2,flour
+2,domestic eggs
+3,root vegetables
+3,frozen vegetables
+3,tropical fruit
+3,other vegetables
+4,root vegetables
+4,tropical fruit
+4,ice cream
+4,canned beer
+4,yogurt
+4,margarine
+4,whole milk
+4,domestic eggs
+5,bottled water
+5,beef
+5,pip fruit
+5,whole milk
+5,chicken
+6,yogurt
+6,root vegetables
+6,pip fruit
+7,rolls/buns
+7,tropical fruit
+7,yogurt
+7,shopping bags
+7,whole milk
+7,soda
+8,tropical fruit
+8,coffee
+8,beef
+8,yogurt
+8,pip fruit
+8,whole milk
+9,root vegetables
+9,rolls/buns
+9,other vegetables
+9,shopping bags
+9,soda
+9,domestic eggs
+10,root vegetables
+10,chocolate
+10,rolls/buns
+10,tropical fruit
+10,coffee
+10,sausage
+10,ice cream
+10,yogurt
+10,whole milk
+11,chicken
+11,citrus fruit
+12,tropical fruit
+12,yogurt
+12,shopping bags
+12,whole milk
+12,soda
+13,pastry
+13,root vegetables
+13,bottled water
+13,coffee
+13,sausage
+13,curd
+13,pip fruit
+13,pork
+14,rolls/buns
+14,tropical fruit
+14,bottled water
+14,coffee
+14,yogurt
+14,margarine
+14,whole milk
+14,flour
+14,domestic eggs
+15,root vegetables
+15,other vegetables
+15,ice cream
+15,shopping bags
+15,pip fruit
+15,margarine
+16,pastry
+16,other vegetables
+16,tropical fruit
+16,beef
+16,yogurt
+16,pork
+16,whole milk
+16,chicken
+17,pastry
+17,root vegetables
+17,rolls/buns
+17,chocolate
+17,coffee
+18,root vegetables
+18,other vegetables
+18,margarine
+18,whipped/sour cream
+19,root vegetables
+19,tropical fruit
+19,other vegetables
+19,yogurt
+19,pip fruit
+19,flour
+19,bottled beer
+19,domestic eggs
+20,root vegetables
+20,chocolate
+20,tropical fruit
+20,other vegetables
+20,sausage
+20,canned beer
+20,yogurt
+20,shopping bags
+21,yogurt
+21,chicken
+21,tropical fruit
+21,whole milk
+22,yogurt
+22,root vegetables
+22,other vegetables
+23,rolls/buns
+23,tropical fruit
+23,coffee
+23,canned beer
+23,yogurt
+23,shopping bags
+23,frozen vegetables
+23,whole milk
+23,bottled beer
+24,pastry
+24,flour
+24,coffee
+24,curd
+24,whole milk
+24,soda
+24,domestic eggs
+25,pastry
+25,citrus fruit
+25,tropical fruit
+25,bottled water
+25,canned beer
+25,yogurt
+25,whole milk
+25,soda
+25,bottled beer
+26,pastry
+26,bottled water
+26,coffee
+26,soda
+26,frozen vegetables
+26,pip fruit
+26,chicken
+26,flour
+27,root vegetables
+27,other vegetables
+27,frozen vegetables
+27,margarine
+27,pork
+28,tropical fruit
+28,sausage
+28,yogurt
+28,whole milk
+28,chicken
+29,pastry
+29,coffee
+29,whipped/sour cream
+29,whole milk
+29,soda
+30,other vegetables
+30,tropical fruit
+30,chocolate
+31,root vegetables
+31,other vegetables
+31,flour
+32,chicken
+32,root vegetables
+32,other vegetables
+33,yogurt
+33,root vegetables
+33,other vegetables
+33,curd
+34,bottled water
+34,coffee
+34,canned beer
+34,frozen vegetables
+34,pip fruit
+35,root vegetables
+35,citrus fruit
+35,other vegetables
+35,ice cream
+35,chicken
+35,flour
+36,tropical fruit
+36,sausage
+36,yogurt
+36,frozen vegetables
+36,margarine
+36,whole milk
+36,soda
+36,bottled beer
+37,chocolate
+37,tropical fruit
+37,yogurt
+37,whole milk
+37,domestic eggs
+38,whole milk
+38,pastry
+38,rolls/buns
+38,coffee
+39,yogurt
+39,whole milk
+39,tropical fruit
+40,yogurt
+40,pastry
+40,tropical fruit
+40,whole milk
+41,curd
+41,root vegetables
+41,pip fruit
+41,other vegetables
+42,pastry
+42,chocolate
+42,tropical fruit
+42,coffee
+42,yogurt
+42,whipped/sour cream
+42,flour
+43,root vegetables
+43,other vegetables
+43,canned beer
+43,curd
+43,soda
+44,curd
+44,other vegetables
+44,flour
+44,bottled beer
+45,pastry
+45,other vegetables
+45,flour
+45,coffee
+45,beef
+45,shopping bags
+45,soda
+46,root vegetables
+46,other vegetables
+46,domestic eggs
+47,pastry
+47,tropical fruit
+47,bottled water
+47,coffee
+47,pip fruit
+47,bottled beer
+48,coffee
+48,pastry
+48,bottled beer
+49,other vegetables
+49,tropical fruit
+49,yogurt
+49,pork
+49,margarine
+49,whole milk
+49,soda
+49,domestic eggs
+50,coffee
+50,chicken
+50,pastry
+51,root vegetables
+51,other vegetables
+51,whipped/sour cream
+51,canned beer
+52,whole milk
+52,shopping bags
+52,other vegetables
+52,bottled water
+53,root vegetables
+53,citrus fruit
+53,other vegetables
+53,beef
+53,bottled beer
+54,tropical fruit
+54,beef
+54,ice cream
+54,curd
+54,yogurt
+54,whipped/sour cream
+54,whole milk
+54,domestic eggs
+55,coffee
+55,pastry
+55,other vegetables
+55,chocolate
+56,yogurt
+56,whole milk
+56,tropical fruit
+56,flour
+57,root vegetables
+57,chocolate
+57,other vegetables
+58,rolls/buns
+58,other vegetables
+58,tropical fruit
+58,bottled water
+58,coffee
+58,yogurt
+58,frozen vegetables
+58,whole milk
+59,shopping bags
+59,soda
+60,rolls/buns
+60,other vegetables
+60,tropical fruit
+60,chocolate
+60,root vegetables
+60,coffee
+61,pastry
+61,root vegetables
+61,chocolate
+61,frozen vegetables
+61,pip fruit
+62,tropical fruit
+62,yogurt
+62,shopping bags
+62,pip fruit
+62,whole milk
+63,pastry
+63,rolls/buns
+63,citrus fruit
+63,root vegetables
+63,other vegetables
+63,whole milk
+63,chicken
+63,bottled beer
+64,root vegetables
+64,rolls/buns
+64,tropical fruit
+64,yogurt
+64,frozen vegetables
+64,whole milk
+64,soda
+64,domestic eggs
+65,rolls/buns
+65,tropical fruit
+65,sausage
+65,yogurt
+65,whole milk
+66,root vegetables
+66,citrus fruit
+66,other vegetables
+66,ice cream
+66,pork
+66,domestic eggs
+67,citrus fruit
+67,curd
+67,frozen vegetables
+67,pork
+67,whole milk
+67,domestic eggs
+68,yogurt
+68,whole milk
+68,tropical fruit
+69,root vegetables
+69,other vegetables
+69,flour
+70,coffee
+70,pastry
+70,root vegetables
+70,citrus fruit
+71,curd
+71,pastry
+71,coffee
+71,margarine
+72,rolls/buns
+72,other vegetables
+72,root vegetables
+72,pip fruit
+72,margarine
+72,whipped/sour cream
+73,whole milk
+73,pastry
+73,other vegetables
+73,coffee
+74,root vegetables
+74,other vegetables
+74,bottled water
+74,ice cream
+74,pip fruit
+74,flour
+74,bottled beer
+74,domestic eggs
+75,yogurt
+75,whole milk
+75,tropical fruit
+75,soda
+76,other vegetables
+76,chocolate
+76,root vegetables
+76,sausage
+76,yogurt
+76,pork
+76,domestic eggs
+77,pastry
+77,other vegetables
+77,citrus fruit
+77,coffee
+77,sausage
+77,yogurt
+78,yogurt
+78,whole milk
+78,sausage
+78,tropical fruit
+79,curd
+79,root vegetables
+79,other vegetables
+79,soda
+80,pastry
+80,tropical fruit
+80,coffee
+80,canned beer
+80,yogurt
+80,flour
+81,whole milk
+81,yogurt
+81,tropical fruit
+81,canned beer
+82,pastry
+82,coffee
+82,beef
+82,canned beer
+82,curd
+83,coffee
+83,pastry
+83,pip fruit
+83,bottled water
+84,coffee
+84,shopping bags
+84,pastry
+85,root vegetables
+85,tropical fruit
+85,yogurt
+85,pork
+85,whole milk
+85,bottled beer
+86,whole milk
+86,tropical fruit
+87,pastry
+87,rolls/buns
+87,tropical fruit
+87,yogurt
+87,pip fruit
+87,whole milk
+87,chicken
+88,pastry
+88,curd
+88,shopping bags
+88,frozen vegetables
+88,pork
+88,domestic eggs
+89,yogurt
+89,whole milk
+89,pip fruit
+89,tropical fruit
+90,coffee
+90,other vegetables
+90,soda
+90,root vegetables
+91,pastry
+91,root vegetables
+91,other vegetables
+91,coffee
+91,beef
+91,canned beer
+91,frozen vegetables
+91,soda
+92,root vegetables
+92,other vegetables
+92,tropical fruit
+92,ice cream
+92,canned beer
+92,yogurt
+92,pip fruit
+92,whole milk
+93,root vegetables
+93,tropical fruit
+93,sausage
+93,canned beer
+93,curd
+93,yogurt
+93,whole milk
+93,flour
+94,pastry
+94,root vegetables
+94,citrus fruit
+94,other vegetables
+94,flour
+94,coffee
+94,curd
+94,soda
+95,pastry
+95,citrus fruit
+95,tropical fruit
+95,ice cream
+95,canned beer
+95,yogurt
+95,shopping bags
+95,whole milk
+95,domestic eggs
+96,root vegetables
+96,other vegetables
+96,bottled water
+96,curd
+96,shopping bags
+96,flour
+97,tropical fruit
+97,yogurt
+97,shopping bags
+97,pork
+97,whole milk
+97,domestic eggs
+98,beef
+98,root vegetables
+98,other vegetables
+98,canned beer
+99,pastry
+99,root vegetables
+99,coffee
+99,curd
+99,frozen vegetables
+99,whipped/sour cream
+99,bottled beer
+100,rolls/buns
+100,citrus fruit
+100,root vegetables
+100,bottled water
+100,other vegetables
+100,curd
+100,frozen vegetables
+100,margarine
+101,pork
+102,citrus fruit
+102,tropical fruit
+102,curd
+102,yogurt
+102,whole milk
+103,yogurt
+103,whole milk
+103,tropical fruit
+104,rolls/buns
+104,root vegetables
+104,other vegetables
+104,coffee
+104,chicken
+104,bottled beer
+105,root vegetables
+105,chocolate
+105,tropical fruit
+105,ice cream
+105,yogurt
+105,shopping bags
+105,whipped/sour cream
+105,whole milk
+106,pastry
+106,tropical fruit
+106,bottled water
+106,coffee
+106,canned beer
+106,whole milk
+106,chicken
+106,soda
+107,other vegetables
+107,tropical fruit
+107,root vegetables
+107,frozen vegetables
+107,soda
+107,bottled beer
+107,domestic eggs
+108,tropical fruit
+108,coffee
+108,curd
+108,yogurt
+108,frozen vegetables
+108,whole milk
+108,domestic eggs
+109,root vegetables
+109,other vegetables
+109,coffee
+109,frozen vegetables
+109,pork
+109,flour
+110,pastry
+110,bottled water
+110,coffee
+110,pip fruit
+110,whipped/sour cream
+110,flour
+110,bottled beer
+111,tropical fruit
+111,yogurt
+111,frozen vegetables
+111,pip fruit
+111,margarine
+111,whipped/sour cream
+111,whole milk
+111,chicken
+112,yogurt
+112,whole milk
+112,ice cream
+112,tropical fruit
+113,pastry
+113,rolls/buns
+113,tropical fruit
+113,yogurt
+113,whole milk
+113,domestic eggs
+114,tropical fruit
+114,ice cream
+114,yogurt
+114,shopping bags
+114,whole milk
+115,root vegetables
+115,rolls/buns
+115,other vegetables
+115,canned beer
+116,root vegetables
+116,other vegetables
+116,canned beer
+116,pork
+116,bottled beer
+117,root vegetables
+117,chocolate
+117,other vegetables
+117,ice cream
+117,shopping bags
+117,whole milk
+117,chicken
+118,pastry
+118,citrus fruit
+118,coffee
+118,shopping bags
+118,chicken
+119,pastry
+119,coffee
+119,beef
+119,flour
+119,domestic eggs
+120,tropical fruit
+120,canned beer
+120,yogurt
+120,pip fruit
+120,whipped/sour cream
+120,whole milk
+121,pastry
+121,coffee
+121,beef
+121,curd
+121,shopping bags
+122,yogurt
+122,whole milk
+122,coffee
+122,domestic eggs
+123,rolls/buns
+123,chocolate
+123,root vegetables
+123,other vegetables
+123,curd
+123,margarine
+123,whole milk
+124,other vegetables
+124,tropical fruit
+124,bottled water
+124,yogurt
+124,shopping bags
+124,pip fruit
+124,whole milk
+125,pastry
+125,coffee
+125,shopping bags
+125,pip fruit
+125,chicken
+126,rolls/buns
+126,tropical fruit
+126,yogurt
+126,pip fruit
+126,pork
+126,whipped/sour cream
+126,whole milk
+127,pastry
+127,rolls/buns
+127,other vegetables
+127,tropical fruit
+127,coffee
+127,sausage
+127,margarine
+128,other vegetables
+128,tropical fruit
+128,root vegetables
+128,yogurt
+128,pork
+128,whole milk
+128,chicken
+129,yogurt
+129,root vegetables
+129,tropical fruit
+129,other vegetables
+130,chocolate
+131,tropical fruit
+131,sausage
+131,ice cream
+131,yogurt
+131,pip fruit
+131,whole milk
+131,chicken
+132,tropical fruit
+132,flour
+132,ice cream
+132,yogurt
+132,pork
+132,whole milk
+132,chicken
+132,soda
+133,whole milk
+133,chocolate
+133,soda
+134,root vegetables
+134,rolls/buns
+134,other vegetables
+134,ice cream
+134,curd
+134,shopping bags
+135,root vegetables
+135,tropical fruit
+135,citrus fruit
+135,other vegetables
+135,ice cream
+135,curd
+135,chicken
+135,soda
+136,beef
+137,root vegetables
+137,sausage
+137,other vegetables
+138,pastry
+138,rolls/buns
+138,coffee
+138,sausage
+138,frozen vegetables
+138,margarine
+138,whole milk
+139,pastry
+139,coffee
+139,sausage
+139,canned beer
+139,margarine
+139,soda
+140,pastry
+140,bottled water
+140,coffee
+140,ice cream
+140,canned beer
+140,yogurt
+141,root vegetables
+141,other vegetables
+141,coffee
+141,beef
+141,pip fruit
+141,whipped/sour cream
+141,chicken
+141,domestic eggs
+142,pastry
+142,rolls/buns
+142,chocolate
+142,tropical fruit
+142,yogurt
+142,pip fruit
+142,pork
+142,whole milk
+143,root vegetables
+143,tropical fruit
+143,chocolate
+143,other vegetables
+143,chicken
+143,bottled beer
+144,pastry
+144,root vegetables
+144,other vegetables
+144,bottled water
+144,whipped/sour cream
+144,whole milk
+145,pastry
+145,tropical fruit
+145,beef
+145,yogurt
+145,pip fruit
+145,whole milk
+146,ice cream
+146,frozen vegetables
+146,pip fruit
+146,whole milk
+146,domestic eggs
+147,coffee
+147,pastry
+147,tropical fruit
+148,root vegetables
+148,tropical fruit
+148,other vegetables
+148,ice cream
+148,chicken
+148,domestic eggs
+149,rolls/buns
+149,citrus fruit
+149,tropical fruit
+149,beef
+149,yogurt
+149,whipped/sour cream
+149,whole milk
+149,bottled beer
+150,root vegetables
+150,tropical fruit
+150,citrus fruit
+150,chocolate
+150,other vegetables
+150,sausage
+150,curd
+150,whipped/sour cream
+151,tropical fruit
+151,canned beer
+151,yogurt
+151,whole milk
+151,flour
+151,domestic eggs
+152,tropical fruit
+152,citrus fruit
+152,flour
+152,yogurt
+152,pip fruit
+152,whole milk
+152,soda
+152,bottled beer
+153,root vegetables
+153,other vegetables
+153,flour
+154,root vegetables
+154,chocolate
+154,bottled water
+154,pip fruit
+154,whipped/sour cream
+154,flour
+155,root vegetables
+155,citrus fruit
+155,tropical fruit
+155,coffee
+155,yogurt
+155,pork
+155,whole milk
+155,soda
+156,pastry
+156,citrus fruit
+156,bottled water
+156,coffee
+156,whole milk
+157,other vegetables
+157,pip fruit
+158,root vegetables
+158,citrus fruit
+158,other vegetables
+158,ice cream
+158,yogurt
+158,margarine
+158,chicken
+159,yogurt
+159,whole milk
+159,chocolate
+159,tropical fruit
+160,pastry
+160,other vegetables
+160,tropical fruit
+160,bottled water
+160,yogurt
+160,whole milk
+160,bottled beer
+161,root vegetables
+161,rolls/buns
+161,other vegetables
+161,shopping bags
+161,pork
+161,soda
+162,other vegetables
+162,root vegetables
+162,beef
+162,curd
+162,yogurt
+162,margarine
+163,root vegetables
+163,other vegetables
+163,rolls/buns
+163,tropical fruit
+163,soda
+164,root vegetables
+164,tropical fruit
+164,other vegetables
+164,coffee
+164,beef
+164,chicken
+165,tropical fruit
+165,citrus fruit
+165,chocolate
+165,canned beer
+165,yogurt
+165,whole milk
+165,bottled beer
+166,other vegetables
+166,tropical fruit
+166,flour
+166,coffee
+166,yogurt
+166,whole milk
+166,chicken
+166,soda
+167,tropical fruit
+167,curd
+167,yogurt
+167,pip fruit
+167,whole milk
+168,tropical fruit
+168,bottled water
+168,yogurt
+168,whole milk
+168,domestic eggs
+169,root vegetables
+169,other vegetables
+169,canned beer
+170,other vegetables
+170,citrus fruit
+170,tropical fruit
+170,ice cream
+170,yogurt
+170,whipped/sour cream
+170,whole milk
+171,pastry
+171,rolls/buns
+171,tropical fruit
+171,coffee
+171,curd
+171,pip fruit
+172,root vegetables
+172,chocolate
+172,other vegetables
+172,beef
+172,canned beer
+172,curd
+172,soda
+173,pastry
+173,rolls/buns
+173,other vegetables
+173,bottled water
+173,coffee
+173,yogurt
+173,pip fruit
+173,pork
+174,chocolate
+174,citrus fruit
+174,tropical fruit
+174,yogurt
+174,pork
+174,whole milk
+174,flour
+174,bottled beer
+175,root vegetables
+175,citrus fruit
+175,other vegetables
+175,ice cream
+175,shopping bags
+175,frozen vegetables
+175,pip fruit
+175,domestic eggs
+176,coffee
+176,whole milk
+176,yogurt
+176,tropical fruit
+177,pastry
+177,tropical fruit
+177,coffee
+177,yogurt
+177,pip fruit
+177,whole milk
+177,flour
+178,curd
+178,pastry
+178,coffee
+178,pork
+179,root vegetables
+179,other vegetables
+179,curd
+179,pip fruit
+179,pork
+179,whole milk
+179,chicken
+180,frozen vegetables
+180,whipped/sour cream
+181,root vegetables
+181,chocolate
+181,other vegetables
+181,bottled water
+181,canned beer
+182,rolls/buns
+182,tropical fruit
+182,sausage
+182,canned beer
+182,yogurt
+182,whipped/sour cream
+182,whole milk
+183,pastry
+183,tropical fruit
+183,bottled water
+183,ice cream
+183,canned beer
+183,yogurt
+183,whipped/sour cream
+183,whole milk
+183,soda
+184,root vegetables
+184,other vegetables
+184,pork
+184,chicken
+184,domestic eggs
+185,pastry
+185,pip fruit
+185,soda
+186,pastry
+186,coffee
+186,curd
+186,frozen vegetables
+186,pork
+186,whole milk
+187,root vegetables
+187,other vegetables
+187,frozen vegetables
+187,canned beer
+188,other vegetables
+188,tropical fruit
+188,yogurt
+188,margarine
+188,whole milk
+188,chicken
+188,bottled beer
+189,citrus fruit
+189,tropical fruit
+189,ice cream
+189,yogurt
+189,whipped/sour cream
+189,whole milk
+189,bottled beer
+190,root vegetables
+190,tropical fruit
+190,citrus fruit
+190,bottled water
+190,other vegetables
+190,coffee
+190,beef
+190,ice cream
+191,rolls/buns
+191,tropical fruit
+191,root vegetables
+191,other vegetables
+191,canned beer
+191,pork
+191,soda
+192,coffee
+192,pastry
+192,margarine
+193,root vegetables
+193,citrus fruit
+193,other vegetables
+193,ice cream
+193,frozen vegetables
+193,pip fruit
+194,tropical fruit
+194,yogurt
+194,whipped/sour cream
+194,whole milk
+194,bottled beer
+194,domestic eggs
+195,coffee
+195,pastry
+195,frozen vegetables
+196,coffee
+196,pastry
+196,rolls/buns
+196,pip fruit
+197,pastry
+197,coffee
+197,beef
+197,frozen vegetables
+197,pip fruit
+198,other vegetables
+198,root vegetables
+198,citrus fruit
+198,pork
+198,flour
+199,pastry
+199,root vegetables
+199,other vegetables
+199,sausage
+199,yogurt
+199,whipped/sour cream
+199,bottled beer
+199,domestic eggs
+200,pastry
+200,root vegetables
+200,tropical fruit
+200,ice cream
+200,yogurt
+200,shopping bags
+200,whole milk
+200,bottled beer
+201,other vegetables
+201,tropical fruit
+201,canned beer
+201,yogurt
+201,whole milk
+201,chicken
+202,pastry
+202,coffee
+202,beef
+202,ice cream
+202,curd
+202,shopping bags
+203,pastry
+203,other vegetables
+203,chocolate
+203,coffee
+203,yogurt
+203,frozen vegetables
+203,whipped/sour cream
+204,pastry
+204,coffee
+204,frozen vegetables
+204,whole milk
+204,soda
+204,bottled beer
+205,pastry
+205,rolls/buns
+205,coffee
+205,yogurt
+205,margarine
+205,whipped/sour cream
+206,pastry
+206,root vegetables
+206,other vegetables
+206,coffee
+206,ice cream
+207,coffee
+207,pastry
+208,pastry
+208,root vegetables
+208,other vegetables
+208,ice cream
+208,shopping bags
+208,margarine
+208,chicken
+209,rolls/buns
+209,other vegetables
+209,tropical fruit
+209,coffee
+209,margarine
+210,root vegetables
+210,other vegetables
+210,rolls/buns
+210,tropical fruit
+210,flour
+211,chicken
+211,root vegetables
+211,other vegetables
+212,yogurt
+212,whole milk
+212,tropical fruit
+212,bottled beer
+213,whole milk
+213,pastry
+213,other vegetables
+213,coffee
+214,tropical fruit
+214,sausage
+214,canned beer
+214,yogurt
+214,whole milk
+215,tropical fruit
+215,chocolate
+215,bottled water
+215,beef
+215,curd
+215,yogurt
+215,whole milk
+216,coffee
+216,pastry
+217,tropical fruit
+217,chocolate
+217,curd
+217,yogurt
+217,whipped/sour cream
+217,whole milk
+218,citrus fruit
+218,beef
+218,curd
+218,pip fruit
+218,whole milk
+218,bottled beer
+219,rolls/buns
+219,bottled beer
+220,root vegetables
+220,citrus fruit
+220,other vegetables
+220,ice cream
+220,canned beer
+220,pip fruit
+220,margarine
+221,root vegetables
+221,tropical fruit
+221,yogurt
+221,shopping bags
+221,whipped/sour cream
+221,whole milk
+222,chocolate
+222,citrus fruit
+222,tropical fruit
+222,sausage
+222,ice cream
+222,yogurt
+222,whole milk
+223,pastry
+223,chocolate
+223,coffee
+223,curd
+223,shopping bags
+223,pip fruit
+223,whole milk
+223,chicken
+224,coffee
+224,pastry
+225,root vegetables
+225,tropical fruit
+225,other vegetables
+225,beef
+225,chicken
+226,root vegetables
+226,tropical fruit
+226,other vegetables
+226,margarine
+227,tropical fruit
+227,curd
+227,yogurt
+227,pork
+227,margarine
+227,whole milk
+227,chicken
+227,flour
+228,other vegetables
+228,citrus fruit
+228,chocolate
+228,root vegetables
+228,beef
+228,margarine
+228,bottled beer
+229,rolls/buns
+229,citrus fruit
+229,tropical fruit
+229,yogurt
+229,whole milk
+230,root vegetables
+230,other vegetables
+230,bottled water
+230,beef
+230,yogurt
+231,tropical fruit
+231,yogurt
+231,frozen vegetables
+231,pip fruit
+231,pork
+231,whole milk
+232,pastry
+232,citrus fruit
+232,coffee
+232,beef
+232,flour
+233,pastry
+233,rolls/buns
+233,tropical fruit
+233,coffee
+233,yogurt
+233,chicken
+234,pastry
+234,rolls/buns
+234,coffee
+234,beef
+234,sausage
+234,curd
+234,shopping bags
+234,domestic eggs
+235,root vegetables
+235,pip fruit
+235,other vegetables
+236,root vegetables
+236,other vegetables
+236,sausage
+236,curd
+236,pip fruit
+236,flour
+237,root vegetables
+237,tropical fruit
+237,other vegetables
+237,sausage
+237,curd
+237,whipped/sour cream
+237,whole milk
+237,soda
+238,pastry
+238,rolls/buns
+238,tropical fruit
+238,root vegetables
+238,other vegetables
+238,coffee
+238,margarine
+239,tropical fruit
+239,citrus fruit
+239,ice cream
+239,canned beer
+239,yogurt
+239,margarine
+239,whole milk
+240,yogurt
+240,whole milk
+240,other vegetables
+240,tropical fruit
+241,root vegetables
+241,tropical fruit
+241,other vegetables
+241,yogurt
+241,soda
+241,domestic eggs
+242,curd
+242,ice cream
+242,flour
+243,yogurt
+243,chocolate
+243,flour
+243,canned beer
+244,coffee
+244,other vegetables
+244,pip fruit
+244,canned beer
+245,coffee
+245,pastry
+245,tropical fruit
+245,bottled beer
+246,curd
+246,root vegetables
+246,other vegetables
+247,root vegetables
+247,other vegetables
+247,sausage
+247,shopping bags
+247,pip fruit
+247,soda
+248,rolls/buns
+248,other vegetables
+248,root vegetables
+248,curd
+248,margarine
+249,coffee
+249,pastry
+249,other vegetables
+250,yogurt
+250,beef
+250,other vegetables
+250,root vegetables
+251,coffee
+251,pastry
+251,pork
+252,coffee
+252,pastry
+252,root vegetables
+252,chocolate
+253,pastry
+253,tropical fruit
+253,yogurt
+253,whole milk
+253,chicken
+254,tropical fruit
+254,beef
+254,yogurt
+254,pip fruit
+254,whole milk
+254,domestic eggs
+255,tropical fruit
+255,chocolate
+255,beef
+255,sausage
+255,yogurt
+255,whole milk
+256,other vegetables
+256,tropical fruit
+256,yogurt
+256,pip fruit
+256,whole milk
+257,root vegetables
+257,rolls/buns
+257,other vegetables
+257,flour
+257,frozen vegetables
+257,soda
+258,other vegetables
+258,root vegetables
+258,chocolate
+258,frozen vegetables
+258,soda
+259,coffee
+259,pastry
+259,other vegetables
+260,other vegetables
+260,citrus fruit
+260,frozen vegetables
+260,margarine
+260,whole milk
+260,bottled beer
+261,pastry
+261,coffee
+261,canned beer
+261,curd
+261,whipped/sour cream
+261,soda
+262,pastry
+262,rolls/buns
+262,tropical fruit
+262,coffee
+262,yogurt
+262,whole milk
+263,root vegetables
+263,chocolate
+263,other vegetables
+263,coffee
+263,margarine
+264,tropical fruit
+264,coffee
+264,yogurt
+264,shopping bags
+264,frozen vegetables
+264,whole milk
+265,tropical fruit
+265,coffee
+265,beef
+265,ice cream
+265,canned beer
+265,yogurt
+265,whole milk
+265,soda
+266,root vegetables
+266,other vegetables
+266,canned beer
+266,margarine
+266,chicken
+266,flour
+266,domestic eggs
+267,coffee
+267,pastry
+267,canned beer
+268,pastry
+268,root vegetables
+268,other vegetables
+268,flour
+268,canned beer
+268,soda
+269,rolls/buns
+269,tropical fruit
+269,sausage
+269,yogurt
+269,curd
+269,pip fruit
+269,whipped/sour cream
+269,whole milk
+270,root vegetables
+270,rolls/buns
+270,other vegetables
+271,other vegetables
+271,root vegetables
+271,beef
+271,sausage
+271,yogurt
+271,flour
+271,domestic eggs
+272,pastry
+272,root vegetables
+272,other vegetables
+272,canned beer
+272,curd
+272,soda
+272,domestic eggs
+273,other vegetables
+273,citrus fruit
+273,tropical fruit
+273,coffee
+273,canned beer
+273,yogurt
+273,whole milk
+273,chicken
+273,flour
+274,root vegetables
+274,chocolate
+274,other vegetables
+275,tropical fruit
+275,curd
+275,yogurt
+275,whipped/sour cream
+275,whole milk
+276,coffee
+276,pastry
+276,sausage
+277,root vegetables
+277,other vegetables
+277,pip fruit
+277,chicken
+277,soda
+278,root vegetables
+278,other vegetables
+278,coffee
+278,pork
+278,chicken
+278,domestic eggs
+279,tropical fruit
+279,coffee
+279,ice cream
+279,curd
+279,yogurt
+279,pork
+279,whole milk
+279,domestic eggs
+280,ice cream
+280,pastry
+280,pip fruit
+280,coffee
+281,pastry
+281,bottled water
+281,coffee
+281,sausage
+281,whole milk
+282,rolls/buns
+282,root vegetables
+282,other vegetables
+282,curd
+282,shopping bags
+282,yogurt
+282,flour
+283,coffee
+283,pastry
+283,rolls/buns
+284,shopping bags
+284,root vegetables
+284,other vegetables
+284,canned beer
+285,coffee
+285,pastry
+285,sausage
+285,citrus fruit
+286,pastry
+286,rolls/buns
+286,other vegetables
+286,bottled water
+286,coffee
+286,yogurt
+287,curd
+287,whole milk
+287,yogurt
+287,tropical fruit
+288,root vegetables
+288,other vegetables
+288,coffee
+288,canned beer
+288,curd
+288,whipped/sour cream
+289,root vegetables
+289,tropical fruit
+289,yogurt
+289,frozen vegetables
+289,whole milk
+289,chicken
+290,root vegetables
+290,citrus fruit
+290,chocolate
+290,other vegetables
+290,curd
+290,soda
+291,other vegetables
+291,citrus fruit
+291,tropical fruit
+291,coffee
+291,yogurt
+291,shopping bags
+291,whole milk
+292,yogurt
+292,chicken
+292,coffee
+292,pastry
+293,pastry
+293,root vegetables
+293,other vegetables
+293,whole milk
+293,soda
+294,pastry
+294,bottled water
+294,coffee
+294,yogurt
+294,shopping bags
+294,domestic eggs
+295,tropical fruit
+295,beef
+295,sausage
+295,curd
+295,yogurt
+295,pork
+295,whole milk
+295,domestic eggs
+296,pastry
+296,rolls/buns
+296,other vegetables
+296,root vegetables
+296,canned beer
+296,whole milk
+296,bottled beer
+297,citrus fruit
+297,tropical fruit
+297,ice cream
+297,canned beer
+297,yogurt
+297,shopping bags
+297,margarine
+297,whole milk
+298,yogurt
+298,pastry
+298,tropical fruit
+298,whole milk
+299,rolls/buns
+299,root vegetables
+299,other vegetables
+299,sausage
+299,ice cream
+299,pork
+299,bottled beer
+300,root vegetables
+300,tropical fruit
+300,other vegetables
+301,pastry
+301,rolls/buns
+301,citrus fruit
+301,coffee
+301,shopping bags
+301,frozen vegetables
+302,pastry
+302,tropical fruit
+302,yogurt
+302,whole milk
+302,chicken
+303,root vegetables
+303,tropical fruit
+303,yogurt
+303,frozen vegetables
+303,margarine
+303,whole milk
+303,chicken
+303,soda
+304,tropical fruit
+304,yogurt
+304,pip fruit
+304,margarine
+304,pork
+304,whole milk
+304,soda
+305,rolls/buns
+305,bottled water
+305,yogurt
+305,margarine
+305,chicken
+306,root vegetables
+306,chocolate
+306,other vegetables
+306,curd
+306,margarine
+306,whipped/sour cream
+306,chicken
+306,bottled beer
+307,pastry
+307,rolls/buns
+307,root vegetables
+307,other vegetables
+307,yogurt
+307,margarine
+307,bottled beer
+308,other vegetables
+308,citrus fruit
+308,chocolate
+308,root vegetables
+308,beef
+308,sausage
+308,pip fruit
+309,pastry
+309,other vegetables
+309,coffee
+309,sausage
+309,bottled beer
+310,coffee
+310,pastry
+310,margarine
+311,coffee
+311,root vegetables
+311,other vegetables
+312,pastry
+312,chocolate
+312,coffee
+312,beef
+312,bottled beer
+312,domestic eggs
+313,bottled beer
+314,pastry
+314,root vegetables
+314,other vegetables
+314,coffee
+314,margarine
+314,whipped/sour cream
+315,yogurt
+315,whole milk
+315,tropical fruit
+315,bottled beer
+316,root vegetables
+316,other vegetables
+316,rolls/buns
+316,ice cream
+316,frozen vegetables
+317,coffee
+317,pastry
+317,tropical fruit
+318,root vegetables
+318,other vegetables
+318,bottled water
+318,coffee
+318,sausage
+318,frozen vegetables
+319,tropical fruit
+319,canned beer
+319,yogurt
+319,shopping bags
+319,whole milk
+319,chicken
+320,pastry
+320,other vegetables
+320,rolls/buns
+320,tropical fruit
+320,beef
+320,yogurt
+320,margarine
+320,whole milk
+321,pastry
+321,citrus fruit
+321,coffee
+321,curd
+321,shopping bags
+321,pip fruit
+321,flour
+322,pastry
+322,rolls/buns
+322,chocolate
+322,tropical fruit
+322,yogurt
+322,curd
+322,whole milk
+323,ice cream
+323,citrus fruit
+323,margarine
+324,coffee
+324,ice cream
+325,pastry
+325,coffee
+325,shopping bags
+325,margarine
+325,domestic eggs
+326,curd
+326,pastry
+326,ice cream
+326,coffee
+327,rolls/buns
+327,tropical fruit
+327,sausage
+327,canned beer
+327,curd
+327,yogurt
+327,frozen vegetables
+327,margarine
+327,whole milk
+328,pastry
+328,root vegetables
+328,bottled water
+329,rolls/buns
+329,root vegetables
+329,tropical fruit
+329,yogurt
+329,whole milk
+330,coffee
+330,pastry
+330,frozen vegetables
+331,pastry
+331,other vegetables
+331,tropical fruit
+331,coffee
+331,curd
+331,yogurt
+331,frozen vegetables
+331,whole milk
+331,chicken
+332,pastry
+332,bottled water
+332,coffee
+332,ice cream
+332,yogurt
+332,pork
+333,tropical fruit
+333,yogurt
+333,whole milk
+333,flour
+333,bottled beer
+334,curd
+334,tropical fruit
+334,flour
+335,citrus fruit
+335,tropical fruit
+335,beef
+335,yogurt
+335,whole milk
+335,chicken
+335,flour
+335,bottled beer
+336,coffee
+336,pastry
+336,beef
+336,citrus fruit
+337,curd
+337,sausage
+338,root vegetables
+338,citrus fruit
+338,other vegetables
+338,shopping bags
+338,chicken
+338,bottled beer
+339,root vegetables
+339,other vegetables
+339,bottled water
+339,beef
+339,pork
+340,pastry
+340,other vegetables
+340,coffee
+340,margarine
+340,whipped/sour cream
+341,pastry
+341,rolls/buns
+341,citrus fruit
+341,coffee
+341,ice cream
+341,frozen vegetables
+341,soda
+342,pastry
+342,coffee
+342,yogurt
+342,frozen vegetables
+342,bottled beer
+343,coffee
+343,pastry
+343,tropical fruit
+344,whole milk
+344,root vegetables
+344,other vegetables
+344,canned beer
+345,root vegetables
+345,rolls/buns
+345,tropical fruit
+345,other vegetables
+345,shopping bags
+346,pastry
+347,pastry
+347,other vegetables
+347,citrus fruit
+347,beef
+347,yogurt
+347,margarine
+348,pastry
+348,coffee
+348,ice cream
+348,yogurt
+348,pork
+348,chicken
+349,rolls/buns
+349,tropical fruit
+349,coffee
+349,yogurt
+349,pip fruit
+349,whole milk
+350,root vegetables
+350,other vegetables
+350,flour
+350,domestic eggs
+351,citrus fruit
+351,tropical fruit
+351,yogurt
+351,whole milk
+351,chicken
+351,soda
+352,root vegetables
+352,tropical fruit
+352,other vegetables
+353,rolls/buns
+353,root vegetables
+353,other vegetables
+353,pork
+353,whipped/sour cream
+353,soda
+353,bottled beer
+354,root vegetables
+354,other vegetables
+354,margarine
+355,yogurt
+355,whole milk
+355,ice cream
+355,tropical fruit
+356,coffee
+356,root vegetables
+356,other vegetables
+357,rolls/buns
+357,bottled water
+357,canned beer
+357,curd
+357,frozen vegetables
+358,root vegetables
+358,frozen vegetables
+358,other vegetables
+359,other vegetables
+359,root vegetables
+359,shopping bags
+359,whipped/sour cream
+359,whole milk
+359,domestic eggs
+360,other vegetables
+360,root vegetables
+360,pip fruit
+360,whole milk
+360,flour
+361,yogurt
+361,whole milk
+361,sausage
+361,tropical fruit
+362,pastry
+362,chocolate
+362,tropical fruit
+362,flour
+362,yogurt
+362,margarine
+362,whole milk
+362,chicken
+362,soda
+363,pastry
+363,root vegetables
+363,other vegetables
+363,pork
+363,domestic eggs
+364,tropical fruit
+364,bottled water
+364,beef
+364,ice cream
+364,yogurt
+364,margarine
+364,whipped/sour cream
+364,whole milk
+364,bottled beer
+365,root vegetables
+365,other vegetables
+365,citrus fruit
+365,tropical fruit
+365,beef
+365,yogurt
+365,whole milk
+365,chicken
+365,bottled beer
+366,pastry
+367,tropical fruit
+367,yogurt
+367,shopping bags
+367,pip fruit
+367,pork
+367,whipped/sour cream
+367,whole milk
+367,domestic eggs
+368,root vegetables
+368,citrus fruit
+368,other vegetables
+368,tropical fruit
+368,sausage
+368,yogurt
+368,margarine
+368,whole milk
+368,chicken
+369,root vegetables
+369,beef
+369,other vegetables
+370,shopping bags
+370,flour
+370,bottled beer
+370,pastry
+371,root vegetables
+371,other vegetables
+371,beef
+371,sausage
+371,ice cream
+371,whipped/sour cream
+372,root vegetables
+372,other vegetables
+372,flour
+373,tropical fruit
+373,bottled water
+373,coffee
+373,yogurt
+373,pork
+373,whole milk
+373,domestic eggs
+374,yogurt
+374,whole milk
+374,rolls/buns
+374,tropical fruit
+375,coffee
+375,pastry
+375,citrus fruit
+375,bottled beer
+376,root vegetables
+376,ice cream
+376,other vegetables
+376,bottled beer
+377,coffee
+377,pastry
+377,flour
+378,root vegetables
+378,other vegetables
+378,coffee
+378,canned beer
+378,pip fruit
+379,rolls/buns
+380,beef
+380,sausage
+380,frozen vegetables
+380,flour
+381,yogurt
+381,pastry
+381,coffee
+382,pastry
+382,rolls/buns
+382,other vegetables
+382,tropical fruit
+382,coffee
+382,beef
+382,yogurt
+382,bottled beer
+383,chocolate
+383,tropical fruit
+383,sausage
+383,yogurt
+383,shopping bags
+383,whole milk
+384,curd
+384,bottled beer
+385,root vegetables
+385,rolls/buns
+385,other vegetables
+385,chicken
+385,bottled beer
+386,pastry
+386,tropical fruit
+386,sausage
+386,yogurt
+386,shopping bags
+386,pip fruit
+386,margarine
+386,whole milk
+387,whole milk
+387,pastry
+387,coffee
+388,tropical fruit
+388,yogurt
+388,shopping bags
+388,frozen vegetables
+388,whole milk
+388,soda
+388,domestic eggs
+389,root vegetables
+389,ice cream
+389,bottled beer
+390,root vegetables
+390,tropical fruit
+390,ice cream
+390,yogurt
+390,whipped/sour cream
+390,whole milk
+391,yogurt
+391,whole milk
+391,tropical fruit
+391,bottled beer
+392,pastry
+392,rolls/buns
+392,coffee
+392,beef
+392,sausage
+392,curd
+392,bottled beer
+393,citrus fruit
+393,tropical fruit
+393,bottled water
+393,ice cream
+393,yogurt
+393,margarine
+393,whole milk
+393,domestic eggs
+394,frozen vegetables
+394,soda
+394,tropical fruit
+395,root vegetables
+395,beef
+395,tropical fruit
+395,other vegetables
+396,root vegetables
+396,chocolate
+396,other vegetables
+396,sausage
+396,domestic eggs
+397,rolls/buns
+397,citrus fruit
+397,coffee
+397,yogurt
+397,shopping bags
+398,chocolate
+398,tropical fruit
+398,canned beer
+398,yogurt
+398,frozen vegetables
+398,pork
+398,whipped/sour cream
+398,whole milk
+398,chicken
+399,root vegetables
+399,rolls/buns
+399,other vegetables
+399,margarine
+399,bottled beer
+400,root vegetables
+400,other vegetables
+400,sausage
+400,yogurt
+400,pork
+400,chicken
+400,domestic eggs
+401,yogurt
+401,chicken
+401,root vegetables
+401,other vegetables
+402,yogurt
+402,whole milk
+402,tropical fruit
+402,pork
+403,tropical fruit
+403,citrus fruit
+403,bottled water
+403,yogurt
+403,whole milk
+404,rolls/buns
+404,tropical fruit
+404,citrus fruit
+404,sausage
+404,yogurt
+404,frozen vegetables
+404,pip fruit
+404,whole milk
+405,root vegetables
+405,citrus fruit
+405,other vegetables
+405,coffee
+405,yogurt
+405,pip fruit
+405,margarine
+406,root vegetables
+406,chocolate
+406,other vegetables
+406,bottled water
+406,yogurt
+406,curd
+406,margarine
+407,pastry
+407,other vegetables
+407,chocolate
+407,tropical fruit
+407,yogurt
+407,pork
+407,whole milk
+408,root vegetables
+408,chocolate
+408,other vegetables
+408,canned beer
+408,pip fruit
+408,margarine
+408,chicken
+409,coffee
+409,pastry
+409,whipped/sour cream
+410,pastry
+410,tropical fruit
+410,citrus fruit
+410,coffee
+410,beef
+410,margarine
+410,whipped/sour cream
+411,rolls/buns
+411,tropical fruit
+411,citrus fruit
+411,ice cream
+411,yogurt
+411,whole milk
+411,bottled beer
+412,root vegetables
+412,tropical fruit
+412,canned beer
+412,yogurt
+412,whipped/sour cream
+412,whole milk
+412,bottled beer
+413,pastry
+413,tropical fruit
+413,ice cream
+413,yogurt
+413,whole milk
+414,root vegetables
+414,other vegetables
+414,yogurt
+414,shopping bags
+414,chicken
+415,pastry
+415,root vegetables
+415,tropical fruit
+415,other vegetables
+415,pip fruit
+415,soda
+415,bottled beer
+416,other vegetables
+416,tropical fruit
+416,yogurt
+416,whole milk
+416,soda
+417,pastry
+417,tropical fruit
+417,bottled water
+417,coffee
+417,canned beer
+418,pastry
+418,root vegetables
+418,other vegetables
+418,bottled water
+418,chicken
+418,flour
+419,rolls/buns
+419,citrus fruit
+419,whipped/sour cream
+419,whole milk
+419,bottled beer
+420,root vegetables
+420,tropical fruit
+420,chocolate
+420,sausage
+420,yogurt
+420,whole milk
+420,bottled beer
+421,coffee
+421,pork
+421,whipped/sour cream
+422,root vegetables
+422,citrus fruit
+422,other vegetables
+422,whole milk
+422,soda
+422,domestic eggs
+423,root vegetables
+423,other vegetables
+423,sausage
+423,chicken
+423,flour
+424,yogurt
+424,shopping bags
+424,tropical fruit
+424,whole milk
+425,rolls/buns
+425,root vegetables
+425,citrus fruit
+425,other vegetables
+425,sausage
+425,domestic eggs
+426,chicken
+426,pip fruit
+426,pork
+426,domestic eggs
+427,coffee
+427,sausage
+427,beef
+427,yogurt
+427,shopping bags
+427,soda
+428,root vegetables
+428,other vegetables
+428,coffee
+428,sausage
+428,yogurt
+428,chicken
+429,pastry
+429,other vegetables
+429,root vegetables
+429,beef
+429,ice cream
+429,yogurt
+430,yogurt
+430,pastry
+430,frozen vegetables
+430,coffee
+431,coffee
+431,shopping bags
+431,bottled water
+431,pastry
+432,coffee
+432,pastry
+432,frozen vegetables
+432,chocolate
+433,citrus fruit
+433,chocolate
+433,tropical fruit
+433,ice cream
+433,yogurt
+433,pork
+433,whipped/sour cream
+433,whole milk
+434,root vegetables
+434,other vegetables
+434,canned beer
+434,curd
+434,soda
+435,coffee
+435,ice cream
+435,pip fruit
+435,margarine
+435,whipped/sour cream
+435,whole milk
+436,other vegetables
+436,chocolate
+436,tropical fruit
+436,yogurt
+436,whipped/sour cream
+436,whole milk
+436,flour
+437,pastry
+437,coffee
+437,yogurt
+437,shopping bags
+437,pork
+437,chicken
+437,flour
+438,other vegetables
+438,chocolate
+439,yogurt
+439,whole milk
+439,root vegetables
+439,tropical fruit
+440,tropical fruit
+440,ice cream
+440,canned beer
+440,yogurt
+440,whole milk
+441,pastry
+441,other vegetables
+441,coffee
+441,whipped/sour cream
+441,chicken
+441,flour
+442,pastry
+442,root vegetables
+442,other vegetables
+442,curd
+442,whipped/sour cream
+442,domestic eggs
+443,tropical fruit
+443,bottled water
+443,yogurt
+443,whole milk
+443,bottled beer
+443,domestic eggs
+444,curd
+444,chicken
+444,flour
+445,root vegetables
+445,tropical fruit
+445,coffee
+445,yogurt
+445,pip fruit
+445,whipped/sour cream
+445,whole milk
+445,domestic eggs
+446,citrus fruit
+446,tropical fruit
+446,ice cream
+446,yogurt
+446,whole milk
+446,chicken
+447,pastry
+447,tropical fruit
+447,beef
+447,sausage
+447,yogurt
+447,whipped/sour cream
+447,whole milk
+447,flour
+447,domestic eggs
+448,chocolate
+449,pastry
+449,coffee
+449,sausage
+449,shopping bags
+449,pork
+449,chicken
+450,other vegetables
+450,citrus fruit
+450,tropical fruit
+450,ice cream
+450,yogurt
+450,whole milk
+451,tropical fruit
+451,yogurt
+451,pip fruit
+451,margarine
+451,whipped/sour cream
+451,whole milk
+451,flour
+452,root vegetables
+452,other vegetables
+452,ice cream
+452,yogurt
+452,pip fruit
+452,soda
+452,domestic eggs
+453,other vegetables
+453,tropical fruit
+453,curd
+453,yogurt
+453,frozen vegetables
+453,margarine
+453,whole milk
+454,yogurt
+454,whole milk
+454,tropical fruit
+454,canned beer
+455,tropical fruit
+455,curd
+455,yogurt
+455,whole milk
+455,chicken
+455,soda
+456,pastry
+456,root vegetables
+456,bottled water
+456,coffee
+456,canned beer
+456,margarine
+456,whipped/sour cream
+457,pastry
+457,tropical fruit
+457,citrus fruit
+457,yogurt
+457,margarine
+457,whole milk
+458,root vegetables
+458,other vegetables
+458,margarine
+459,other vegetables
+459,tropical fruit
+459,bottled water
+459,canned beer
+459,yogurt
+459,pork
+459,whole milk
+459,flour
+460,root vegetables
+460,other vegetables
+460,pork
+461,other vegetables
+461,tropical fruit
+461,citrus fruit
+461,bottled water
+461,yogurt
+461,whole milk
+461,flour
+462,pastry
+462,citrus fruit
+462,coffee
+462,soda
+462,bottled beer
+463,tropical fruit
+463,yogurt
+463,frozen vegetables
+463,pip fruit
+463,whipped/sour cream
+463,whole milk
+463,bottled beer
+464,yogurt
+464,pastry
+464,tropical fruit
+464,whole milk
+465,tropical fruit
+465,bottled water
+465,ice cream
+465,yogurt
+465,pip fruit
+465,margarine
+465,whole milk
+466,beef
+466,citrus fruit
+466,chocolate
+467,coffee
+467,pastry
+467,bottled water
+468,pastry
+468,tropical fruit
+468,canned beer
+468,yogurt
+468,frozen vegetables
+468,pork
+468,whole milk
+469,pastry
+469,tropical fruit
+469,bottled water
+469,yogurt
+469,whipped/sour cream
+469,whole milk
+469,soda
+470,chicken
+470,tropical fruit
+470,bottled beer
+470,pip fruit
+471,chocolate
+471,tropical fruit
+471,yogurt
+471,whole milk
+471,flour
+472,other vegetables
+472,ice cream
+472,tropical fruit
+473,root vegetables
+473,citrus fruit
+473,other vegetables
+473,bottled water
+473,curd
+473,shopping bags
+474,root vegetables
+474,citrus fruit
+474,other vegetables
+474,sausage
+474,ice cream
+474,margarine
+474,chicken
+474,soda
+475,yogurt
+475,whole milk
+475,tropical fruit
+475,whipped/sour cream
+476,pastry
+476,coffee
+476,sausage
+476,ice cream
+476,canned beer
+476,whipped/sour cream
+476,domestic eggs
+477,pastry
+477,root vegetables
+477,tropical fruit
+477,coffee
+477,curd
+477,pork
+477,chicken
+478,root vegetables
+478,frozen vegetables
+478,other vegetables
+479,rolls/buns
+479,chocolate
+479,other vegetables
+479,root vegetables
+479,sausage
+479,pork
+479,soda
+480,root vegetables
+480,chocolate
+480,tropical fruit
+480,bottled water
+480,yogurt
+480,whole milk
+480,domestic eggs
+481,root vegetables
+481,other vegetables
+481,ice cream
+481,curd
+481,soda
+481,bottled beer
+482,root vegetables
+482,frozen vegetables
+482,other vegetables
+483,yogurt
+483,whole milk
+483,tropical fruit
+483,bottled beer
+484,root vegetables
+484,other vegetables
+484,chocolate
+484,bottled beer
+484,domestic eggs
+485,tropical fruit
+485,yogurt
+485,shopping bags
+485,whole milk
+485,flour
+486,yogurt
+486,whole milk
+486,tropical fruit
+486,flour
+487,root vegetables
+487,other vegetables
+488,rolls/buns
+488,citrus fruit
+488,other vegetables
+488,tropical fruit
+488,canned beer
+488,yogurt
+488,whipped/sour cream
+488,whole milk
+488,domestic eggs
+489,chicken
+489,margarine
+490,rolls/buns
+490,sausage
+490,canned beer
+490,curd
+490,shopping bags
+490,bottled beer
+491,bottled water
+491,sausage
+491,yogurt
+491,margarine
+491,soda
+492,pastry
+492,tropical fruit
+492,coffee
+492,yogurt
+492,frozen vegetables
+492,flour
+493,root vegetables
+493,citrus fruit
+493,other vegetables
+494,tropical fruit
+494,canned beer
+494,yogurt
+494,shopping bags
+494,pork
+494,whole milk
+494,bottled beer
+494,domestic eggs
+495,root vegetables
+495,tropical fruit
+495,yogurt
+495,whole milk
+495,chicken
+495,flour
+496,root vegetables
+496,tropical fruit
+496,coffee
+496,canned beer
+496,yogurt
+496,whole milk
+496,chicken
+497,pastry
+497,other vegetables
+497,coffee
+497,ice cream
+497,curd
+497,bottled beer
+498,root vegetables
+498,other vegetables
+498,flour
+499,coffee
+499,pastry
+499,root vegetables
+499,domestic eggs
+500,yogurt
+500,root vegetables
+500,other vegetables
+501,other vegetables
+501,root vegetables
+501,tropical fruit
+501,pork
+501,flour
+502,pastry
+502,tropical fruit
+502,coffee
+502,curd
+502,yogurt
+502,pork
+502,whole milk
+502,chicken
+503,tropical fruit
+503,curd
+503,yogurt
+503,frozen vegetables
+503,whole milk
+504,other vegetables
+504,pip fruit
+504,domestic eggs
+505,tropical fruit
+505,bottled water
+505,canned beer
+505,curd
+505,yogurt
+505,margarine
+505,whipped/sour cream
+505,whole milk
+505,domestic eggs
+506,pastry
+506,coffee
+506,curd
+506,shopping bags
+506,margarine
+507,tropical fruit
+507,ice cream
+507,canned beer
+507,yogurt
+507,whole milk
+508,chicken
+508,root vegetables
+508,other vegetables
+508,domestic eggs
+509,citrus fruit
+509,tropical fruit
+509,ice cream
+509,yogurt
+509,whole milk
+510,other vegetables
+510,tropical fruit
+510,canned beer
+510,yogurt
+510,frozen vegetables
+510,whole milk
+510,domestic eggs
+511,root vegetables
+511,tropical fruit
+511,yogurt
+511,pip fruit
+511,whole milk
+512,coffee
+512,pastry
+512,bottled beer
+513,coffee
+513,pastry
+513,domestic eggs
+514,root vegetables
+514,other vegetables
+514,pip fruit
+515,pastry
+515,rolls/buns
+515,other vegetables
+515,root vegetables
+515,coffee
+515,beef
+516,pastry
+516,root vegetables
+516,citrus fruit
+516,curd
+516,whipped/sour cream
+516,domestic eggs
+517,root vegetables
+518,root vegetables
+518,tropical fruit
+518,other vegetables
+518,flour
+518,ice cream
+518,whipped/sour cream
+518,chicken
+518,soda
+519,shopping bags
+519,root vegetables
+519,tropical fruit
+519,other vegetables
+520,root vegetables
+520,other vegetables
+520,shopping bags
+520,bottled beer
+520,domestic eggs
+521,pastry
+521,coffee
+521,sausage
+521,pip fruit
+521,frozen vegetables
+522,pastry
+522,flour
+522,coffee
+522,beef
+522,whipped/sour cream
+522,soda
+523,pastry
+523,root vegetables
+523,other vegetables
+523,sausage
+524,root vegetables
+524,tropical fruit
+524,other vegetables
+524,yogurt
+524,pip fruit
+524,whole milk
+524,flour
+525,chocolate
+525,citrus fruit
+525,tropical fruit
+525,canned beer
+525,yogurt
+525,whole milk
+525,flour
+526,coffee
+526,shopping bags
+526,chocolate
+526,pastry
+527,pastry
+527,tropical fruit
+527,curd
+527,yogurt
+527,margarine
+527,whole milk
+527,domestic eggs
+528,tropical fruit
+528,yogurt
+528,margarine
+528,whipped/sour cream
+528,whole milk
+528,flour
+528,bottled beer
+529,root vegetables
+529,other vegetables
+529,bottled water
+529,yogurt
+529,flour
+530,margarine
+530,domestic eggs
+531,rolls/buns
+531,other vegetables
+531,tropical fruit
+531,curd
+531,yogurt
+531,pork
+531,whole milk
+531,chicken
+532,tropical fruit
+532,yogurt
+532,margarine
+532,pork
+532,whole milk
+533,root vegetables
+533,tropical fruit
+533,sausage
+533,yogurt
+533,frozen vegetables
+533,whole milk
+533,bottled beer
+534,tropical fruit
+534,coffee
+534,canned beer
+534,curd
+534,yogurt
+534,whipped/sour cream
+534,whole milk
+534,domestic eggs
+535,root vegetables
+535,citrus fruit
+535,other vegetables
+535,pip fruit
+535,whole milk
+535,flour
+535,domestic eggs
+536,tropical fruit
+536,bottled water
+536,beef
+536,canned beer
+536,curd
+536,yogurt
+536,frozen vegetables
+536,whole milk
+536,soda
+537,tropical fruit
+537,coffee
+537,yogurt
+537,frozen vegetables
+537,whole milk
+538,tropical fruit
+538,beef
+538,yogurt
+538,shopping bags
+538,pip fruit
+538,whole milk
+539,tropical fruit
+539,chocolate
+539,ice cream
+539,yogurt
+539,whole milk
+539,bottled beer
+540,rolls/buns
+540,other vegetables
+540,root vegetables
+540,shopping bags
+540,margarine
+540,pork
+540,chicken
+541,other vegetables
+541,tropical fruit
+541,ice cream
+541,yogurt
+541,margarine
+541,whipped/sour cream
+541,whole milk
+542,pastry
+542,root vegetables
+542,other vegetables
+542,beef
+542,canned beer
+542,margarine
+543,frozen vegetables
+544,coffee
+544,pastry
+544,root vegetables
+544,ice cream
+545,curd
+545,rolls/buns
+545,other vegetables
+545,pip fruit
+546,pastry
+546,other vegetables
+546,chocolate
+546,tropical fruit
+546,bottled water
+546,curd
+546,yogurt
+546,whole milk
+547,yogurt
+547,pastry
+547,chocolate
+547,coffee
+548,rolls/buns
+548,citrus fruit
+548,chocolate
+548,bottled water
+548,tropical fruit
+548,yogurt
+548,shopping bags
+548,pork
+548,whole milk
+549,pastry
+549,coffee
+549,curd
+549,shopping bags
+549,domestic eggs
+550,coffee
+550,pastry
+550,beef
+550,ice cream
+551,other vegetables
+551,tropical fruit
+551,flour
+551,sausage
+551,canned beer
+551,yogurt
+551,whole milk
+551,soda
+552,pastry
+552,root vegetables
+552,other vegetables
+553,pastry
+553,root vegetables
+553,other vegetables
+553,coffee
+553,shopping bags
+553,whole milk
+553,chicken
+554,sausage
+554,tropical fruit
+554,whipped/sour cream
+554,domestic eggs
+555,tropical fruit
+555,chocolate
+555,bottled water
+555,curd
+555,shopping bags
+555,yogurt
+555,whole milk
+556,rolls/buns
+556,citrus fruit
+556,tropical fruit
+556,beef
+556,ice cream
+556,yogurt
+556,whole milk
+557,coffee
+557,shopping bags
+557,ice cream
+557,pastry
+558,tropical fruit
+558,yogurt
+558,shopping bags
+558,whole milk
+558,flour
+559,yogurt
+559,whole milk
+559,rolls/buns
+559,tropical fruit
+560,tropical fruit
+560,sausage
+560,yogurt
+560,whole milk
+560,chicken
+560,bottled beer
+561,root vegetables
+561,rolls/buns
+561,other vegetables
+561,bottled water
+562,tropical fruit
+562,canned beer
+562,yogurt
+562,frozen vegetables
+562,whole milk
+562,soda
+562,domestic eggs
+563,pastry
+563,rolls/buns
+563,tropical fruit
+563,coffee
+563,beef
+563,yogurt
+563,shopping bags
+563,whole milk
+564,shopping bags
+564,rolls/buns
+564,flour
+564,chicken
+565,chocolate
+565,tropical fruit
+565,yogurt
+565,frozen vegetables
+565,whole milk
+566,tropical fruit
+566,citrus fruit
+566,bottled water
+566,yogurt
+566,pip fruit
+566,whole milk
+567,root vegetables
+567,rolls/buns
+567,other vegetables
+567,bottled water
+568,root vegetables
+568,rolls/buns
+568,citrus fruit
+568,other vegetables
+568,beef
+568,whipped/sour cream
+569,root vegetables
+569,other vegetables
+569,flour
+569,margarine
+570,root vegetables
+570,citrus fruit
+570,tropical fruit
+570,yogurt
+570,whole milk
+570,soda
+570,bottled beer
+571,coffee
+571,pastry
+571,shopping bags
+571,pork
+572,coffee
+572,pastry
+572,bottled beer
+572,canned beer
+573,pastry
+573,root vegetables
+573,citrus fruit
+573,other vegetables
+573,coffee
+573,ice cream
+573,yogurt
+574,pastry
+574,tropical fruit
+574,yogurt
+574,shopping bags
+574,whole milk
+575,pastry
+575,root vegetables
+575,tropical fruit
+575,chocolate
+575,other vegetables
+575,beef
+575,margarine
+575,whipped/sour cream
+576,root vegetables
+576,other vegetables
+576,chocolate
+576,sausage
+576,soda
+577,bottled water
+577,curd
+577,whole milk
+577,chicken
+577,domestic eggs
+578,root vegetables
+578,tropical fruit
+578,beef
+578,ice cream
+578,yogurt
+578,whole milk
+578,bottled beer
+579,rolls/buns
+579,tropical fruit
+579,beef
+579,canned beer
+579,curd
+579,yogurt
+579,pork
+579,whipped/sour cream
+579,whole milk
+580,tropical fruit
+580,curd
+580,yogurt
+580,pip fruit
+580,whole milk
+581,rolls/buns
+581,shopping bags
+581,beef
+581,bottled beer
+582,shopping bags
+582,frozen vegetables
+582,chocolate
+582,domestic eggs
+583,pastry
+583,other vegetables
+583,coffee
+583,beef
+583,sausage
+583,ice cream
+583,canned beer
+583,domestic eggs
+584,rolls/buns
+584,tropical fruit
+584,coffee
+584,yogurt
+584,margarine
+584,whole milk
+584,chicken
+584,soda
+585,other vegetables
+585,chocolate
+585,bottled water
+585,coffee
+585,sausage
+585,margarine
+586,pastry
+586,tropical fruit
+586,beef
+586,canned beer
+586,yogurt
+586,shopping bags
+586,margarine
+586,whole milk
+586,chicken
+587,yogurt
+587,whole milk
+587,pip fruit
+587,tropical fruit
+588,root vegetables
+588,tropical fruit
+588,chocolate
+588,other vegetables
+588,ice cream
+588,frozen vegetables
+588,bottled beer
+588,domestic eggs
+589,root vegetables
+589,chocolate
+589,other vegetables
+589,ice cream
+589,curd
+589,chicken
+590,tropical fruit
+590,yogurt
+590,whipped/sour cream
+590,whole milk
+590,soda
+591,coffee
+591,pastry
+591,soda
+592,pastry
+592,citrus fruit
+592,tropical fruit
+592,sausage
+592,beef
+592,yogurt
+592,whole milk
+592,bottled beer
+593,pastry
+593,coffee
+593,sausage
+593,whipped/sour cream
+593,soda
+593,bottled beer
+594,pastry
+594,rolls/buns
+594,citrus fruit
+594,other vegetables
+594,coffee
+595,whole milk
+595,pastry
+595,coffee
+596,root vegetables
+596,tropical fruit
+596,other vegetables
+596,bottled water
+596,flour
+596,beef
+596,curd
+596,soda
+597,pastry
+597,tropical fruit
+597,bottled water
+597,canned beer
+597,yogurt
+597,whole milk
+597,bottled beer
+597,domestic eggs
+598,root vegetables
+598,other vegetables
+598,bottled water
+598,canned beer
+598,curd
+598,margarine
+599,root vegetables
+599,chocolate
+599,tropical fruit
+599,coffee
+599,canned beer
+599,yogurt
+599,shopping bags
+599,whole milk
+599,bottled beer
+600,coffee
+600,pastry
+600,root vegetables
+600,pip fruit
+601,yogurt
+601,whole milk
+601,chocolate
+601,tropical fruit
+602,pastry
+602,root vegetables
+602,tropical fruit
+602,bottled water
+602,sausage
+602,yogurt
+602,whole milk
+602,bottled beer
+603,pastry
+603,root vegetables
+603,other vegetables
+603,coffee
+603,shopping bags
+603,frozen vegetables
+603,margarine
+603,whipped/sour cream
+604,pastry
+604,bottled water
+604,coffee
+604,sausage
+604,soda
+604,bottled beer
+605,rolls/buns
+605,citrus fruit
+605,chocolate
+605,tropical fruit
+605,coffee
+605,beef
+605,curd
+605,yogurt
+605,whole milk
+606,yogurt
+606,whole milk
+606,tropical fruit
+607,tropical fruit
+607,sausage
+607,ice cream
+607,yogurt
+607,whole milk
+608,root vegetables
+608,chocolate
+608,other vegetables
+608,coffee
+608,canned beer
+608,yogurt
+609,root vegetables
+609,other vegetables
+609,margarine
+609,whipped/sour cream
+610,pastry
+610,citrus fruit
+610,bottled water
+610,coffee
+610,yogurt
+610,whipped/sour cream
+610,domestic eggs
+611,other vegetables
+611,tropical fruit
+611,sausage
+611,yogurt
+611,whipped/sour cream
+611,whole milk
+612,root vegetables
+612,other vegetables
+612,frozen vegetables
+612,margarine
+612,whipped/sour cream
+612,domestic eggs
+613,root vegetables
+613,other vegetables
+613,ice cream
+613,canned beer
+613,pork
+613,bottled beer
+614,yogurt
+614,whole milk
+614,chocolate
+614,tropical fruit
+615,other vegetables
+615,citrus fruit
+615,tropical fruit
+615,yogurt
+615,whole milk
+616,pastry
+616,citrus fruit
+616,chocolate
+616,bottled water
+616,coffee
+616,chicken
+616,bottled beer
+617,tropical fruit
+617,chocolate
+617,yogurt
+617,frozen vegetables
+617,whole milk
+617,soda
+617,domestic eggs
+618,pastry
+618,other vegetables
+618,coffee
+618,sausage
+618,pork
+618,chicken
+618,domestic eggs
+619,pastry
+619,root vegetables
+619,coffee
+619,canned beer
+619,soda
+619,domestic eggs
+620,other vegetables
+620,tropical fruit
+620,citrus fruit
+620,yogurt
+620,pip fruit
+620,whole milk
+620,chicken
+620,bottled beer
+621,coffee
+621,pastry
+621,bottled beer
+622,coffee
+622,chicken
+622,pastry
+623,root vegetables
+623,beef
+623,other vegetables
+623,flour
+624,root vegetables
+624,other vegetables
+624,coffee
+624,ice cream
+624,margarine
+625,other vegetables
+625,root vegetables
+625,beef
+625,yogurt
+625,pork
+626,pastry
+626,bottled water
+626,coffee
+626,pip fruit
+626,domestic eggs
+627,citrus fruit
+627,chocolate
+627,pip fruit
+628,pastry
+628,coffee
+628,curd
+628,yogurt
+628,pork
+628,chicken
+628,soda
+629,coffee
+629,pastry
+629,pip fruit
+630,yogurt
+630,whole milk
+630,ice cream
+630,tropical fruit
+631,pastry
+631,root vegetables
+631,tropical fruit
+631,other vegetables
+631,curd
+631,shopping bags
+631,pork
+631,chicken
+632,tropical fruit
+632,canned beer
+632,yogurt
+632,shopping bags
+632,pip fruit
+632,margarine
+632,whole milk
+632,bottled beer
+633,shopping bags
+633,root vegetables
+633,other vegetables
+634,sausage
+634,ice cream
+634,bottled beer
+635,pastry
+635,chocolate
+635,coffee
+635,whole milk
+635,chicken
+636,flour
+637,rolls/buns
+637,root vegetables
+637,other vegetables
+637,sausage
+637,ice cream
+637,beef
+637,curd
+637,domestic eggs
+638,root vegetables
+638,tropical fruit
+638,yogurt
+638,pip fruit
+638,pork
+638,whipped/sour cream
+638,whole milk
+639,pastry
+639,chocolate
+639,tropical fruit
+639,yogurt
+639,whole milk
+639,domestic eggs
+640,pastry
+640,tropical fruit
+640,beef
+640,curd
+640,yogurt
+640,whole milk
+640,chicken
+641,coffee
+641,pastry
+641,margarine
+642,root vegetables
+642,other vegetables
+642,bottled water
+642,whole milk
+642,soda
+642,bottled beer
+643,root vegetables
+643,tropical fruit
+643,ice cream
+643,yogurt
+643,margarine
+643,whole milk
+644,rolls/buns
+644,tropical fruit
+644,sausage
+644,yogurt
+644,margarine
+644,whole milk
+645,tropical fruit
+645,bottled water
+645,curd
+645,yogurt
+645,margarine
+645,whole milk
+646,citrus fruit
+646,tropical fruit
+646,ice cream
+646,canned beer
+646,chicken
+646,flour
+647,rolls/buns
+647,root vegetables
+647,other vegetables
+647,yogurt
+647,whipped/sour cream
+647,whole milk
+647,soda
+648,pastry
+648,coffee
+648,ice cream
+648,curd
+648,whole milk
+648,bottled beer
+649,rolls/buns
+649,tropical fruit
+649,ice cream
+649,yogurt
+649,whipped/sour cream
+649,whole milk
+650,coffee
+650,pastry
+650,flour
+651,pastry
+651,root vegetables
+651,other vegetables
+652,pastry
+652,coffee
+652,yogurt
+652,shopping bags
+652,chicken
+653,tropical fruit
+653,curd
+653,yogurt
+653,margarine
+653,whole milk
+654,root vegetables
+654,chocolate
+654,other vegetables
+654,bottled water
+654,coffee
+654,margarine
+654,whole milk
+655,root vegetables
+655,coffee
+655,canned beer
+655,yogurt
+655,margarine
+655,flour
+656,rolls/buns
+656,tropical fruit
+656,yogurt
+656,whole milk
+656,soda
+657,coffee
+657,pastry
+657,chocolate
+658,pastry
+658,tropical fruit
+658,beef
+658,canned beer
+658,yogurt
+658,whole milk
+659,root vegetables
+659,rolls/buns
+659,tropical fruit
+659,other vegetables
+659,margarine
+660,citrus fruit
+660,tropical fruit
+660,coffee
+660,ice cream
+660,yogurt
+660,whole milk
+660,chicken
+660,flour
+661,root vegetables
+661,citrus fruit
+661,tropical fruit
+661,coffee
+661,yogurt
+661,shopping bags
+661,frozen vegetables
+661,whole milk
+661,flour
+662,coffee
+662,pastry
+662,beef
+663,tropical fruit
+663,yogurt
+663,shopping bags
+663,whipped/sour cream
+663,whole milk
+664,pastry
+664,rolls/buns
+664,coffee
+664,frozen vegetables
+664,margarine
+665,sausage
+666,shopping bags
+666,root vegetables
+666,other vegetables
+666,pork
+667,pastry
+667,bottled water
+667,coffee
+667,curd
+667,domestic eggs
+668,whole milk
+668,root vegetables
+668,other vegetables
+669,yogurt
+669,whole milk
+669,pip fruit
+669,tropical fruit
+670,root vegetables
+670,beef
+670,other vegetables
+671,pastry
+671,coffee
+671,ice cream
+671,frozen vegetables
+671,margarine
+672,root vegetables
+672,rolls/buns
+672,other vegetables
+672,ice cream
+672,shopping bags
+672,margarine
+673,rolls/buns
+673,citrus fruit
+673,yogurt
+673,pip fruit
+673,frozen vegetables
+674,pastry
+674,root vegetables
+674,other vegetables
+674,domestic eggs
+675,rolls/buns
+675,citrus fruit
+675,curd
+675,margarine
+675,pork
+675,chicken
+676,rolls/buns
+676,other vegetables
+676,tropical fruit
+676,root vegetables
+676,canned beer
+676,soda
+676,bottled beer
+677,citrus fruit
+678,pastry
+678,bottled water
+678,flour
+678,coffee
+678,ice cream
+678,yogurt
+678,whole milk
+678,soda
+679,root vegetables
+679,sausage
+679,other vegetables
+679,whipped/sour cream
+680,pastry
+680,bottled water
+680,coffee
+680,sausage
+680,yogurt
+680,pip fruit
+680,chicken
+680,flour
+681,pastry
+681,tropical fruit
+681,beef
+681,canned beer
+681,yogurt
+681,whole milk
+681,chicken
+681,soda
+682,coffee
+682,pastry
+682,pip fruit
+683,rolls/buns
+683,root vegetables
+683,other vegetables
+683,frozen vegetables
+683,margarine
+683,whipped/sour cream
+683,bottled beer
+684,pastry
+684,chocolate
+684,bottled water
+684,coffee
+684,sausage
+684,pip fruit
+685,tropical fruit
+685,flour
+685,curd
+685,yogurt
+685,frozen vegetables
+685,whole milk
+685,soda
+686,yogurt
+686,whole milk
+686,tropical fruit
+687,yogurt
+687,shopping bags
+687,bottled water
+688,coffee
+688,pastry
+688,domestic eggs
+689,pastry
+689,tropical fruit
+689,coffee
+689,canned beer
+689,pip fruit
+689,margarine
+689,flour
+690,other vegetables
+690,tropical fruit
+690,sausage
+690,curd
+690,yogurt
+690,frozen vegetables
+690,whole milk
+690,soda
+691,pastry
+691,rolls/buns
+691,other vegetables
+691,citrus fruit
+691,coffee
+691,shopping bags
+691,bottled beer
+692,pastry
+692,root vegetables
+692,rolls/buns
+692,other vegetables
+692,domestic eggs
+693,pastry
+693,root vegetables
+693,citrus fruit
+693,chocolate
+693,coffee
+694,tropical fruit
+694,chocolate
+694,coffee
+694,sausage
+694,whipped/sour cream
+694,bottled beer
+695,coffee
+695,pastry
+695,flour
+695,domestic eggs
+696,yogurt
+696,whole milk
+697,root vegetables
+697,tropical fruit
+697,other vegetables
+698,pastry
+698,root vegetables
+698,other vegetables
+698,ice cream
+698,curd
+698,pork
+698,whole milk
+698,chicken
+699,root vegetables
+699,citrus fruit
+699,tropical fruit
+699,other vegetables
+699,flour
+699,frozen vegetables
+699,soda
+700,yogurt
+700,pastry
+700,coffee
+701,other vegetables
+702,tropical fruit
+702,sausage
+702,ice cream
+702,canned beer
+702,yogurt
+702,whole milk
+702,flour
+702,bottled beer
+703,yogurt
+703,whole milk
+703,frozen vegetables
+703,tropical fruit
+704,rolls/buns
+704,chocolate
+704,other vegetables
+704,canned beer
+705,yogurt
+705,whole milk
+705,tropical fruit
+705,citrus fruit
+706,pastry
+706,coffee
+706,beef
+706,ice cream
+706,shopping bags
+707,pastry
+707,tropical fruit
+707,yogurt
+707,pip fruit
+707,whole milk
+707,bottled beer
+708,yogurt
+708,chicken
+708,coffee
+708,pastry
+709,yogurt
+709,whole milk
+709,tropical fruit
+710,pastry
+710,root vegetables
+710,other vegetables
+710,canned beer
+710,soda
+710,bottled beer
+711,root vegetables
+711,citrus fruit
+711,other vegetables
+711,bottled beer
+712,yogurt
+712,whole milk
+712,rolls/buns
+712,tropical fruit
+713,pastry
+713,other vegetables
+713,citrus fruit
+713,root vegetables
+713,coffee
+713,ice cream
+713,pork
+714,rolls/buns
+714,tropical fruit
+714,ice cream
+714,yogurt
+714,whole milk
+715,shopping bags
+715,other vegetables
+715,frozen vegetables
+716,whole milk
+716,bottled water
+716,pork
+717,root vegetables
+717,tropical fruit
+717,other vegetables
+717,flour
+717,soda
+717,domestic eggs
+718,whole milk
+718,yogurt
+718,tropical fruit
+718,soda
+719,yogurt
+719,pastry
+719,root vegetables
+719,coffee
+720,rolls/buns
+720,other vegetables
+720,root vegetables
+720,curd
+720,margarine
+721,whole milk
+721,rolls/buns
+721,pork
+722,coffee
+722,pastry
+722,bottled beer
+722,margarine
+723,coffee
+723,pastry
+723,pork
+724,other vegetables
+725,bottled water
+726,tropical fruit
+726,yogurt
+726,shopping bags
+726,pork
+726,whipped/sour cream
+726,whole milk
+726,flour
+727,pastry
+727,root vegetables
+727,bottled water
+727,coffee
+727,sausage
+727,canned beer
+727,pip fruit
+727,bottled beer
+728,coffee
+728,root vegetables
+728,other vegetables
+729,root vegetables
+729,citrus fruit
+729,other vegetables
+729,margarine
+730,rolls/buns
+730,other vegetables
+730,tropical fruit
+730,yogurt
+730,shopping bags
+730,pip fruit
+730,whipped/sour cream
+730,whole milk
+731,root vegetables
+731,beef
+731,other vegetables
+731,margarine
+732,root vegetables
+732,other vegetables
+732,beef
+732,ice cream
+732,sausage
+732,shopping bags
+732,whole milk
+732,domestic eggs
+733,pastry
+733,root vegetables
+733,chocolate
+733,other vegetables
+733,sausage
+733,frozen vegetables
+734,whole milk
+734,pastry
+734,root vegetables
+734,other vegetables
+735,coffee
+735,pastry
+735,beef
+736,beef
+737,chocolate
+737,tropical fruit
+737,bottled water
+737,sausage
+737,yogurt
+737,whole milk
+737,chicken
+738,tropical fruit
+738,beef
+738,yogurt
+738,pip fruit
+738,pork
+738,whole milk
+738,flour
+738,domestic eggs
+739,root vegetables
+739,beef
+739,chocolate
+739,other vegetables
+740,root vegetables
+740,tropical fruit
+740,other vegetables
+740,bottled water
+741,pastry
+741,root vegetables
+741,chocolate
+741,coffee
+741,sausage
+741,ice cream
+741,yogurt
+741,whole milk
+742,tropical fruit
+742,citrus fruit
+742,bottled water
+742,yogurt
+742,whipped/sour cream
+742,whole milk
+742,domestic eggs
+743,root vegetables
+743,tropical fruit
+743,other vegetables
+744,root vegetables
+744,frozen vegetables
+744,other vegetables
+745,root vegetables
+745,tropical fruit
+745,coffee
+745,beef
+745,yogurt
+745,whole milk
+746,pastry
+746,other vegetables
+746,root vegetables
+746,bottled water
+746,beef
+746,yogurt
+746,whole milk
+747,coffee
+747,chicken
+747,soda
+747,pastry
+748,rolls/buns
+748,ice cream
+748,sausage
+749,pastry
+749,chocolate
+749,tropical fruit
+749,citrus fruit
+749,yogurt
+749,whole milk
+749,soda
+750,coffee
+750,pastry
+750,flour
+750,canned beer
+751,pastry
+751,ice cream
+751,margarine
+751,bottled water
+752,pastry
+752,tropical fruit
+752,chocolate
+752,coffee
+752,beef
+752,sausage
+752,curd
+753,citrus fruit
+753,tropical fruit
+753,ice cream
+753,yogurt
+753,whole milk
+753,flour
+754,ice cream
+755,root vegetables
+755,other vegetables
+755,chocolate
+755,bottled water
+755,chicken
+756,tropical fruit
+756,chocolate
+756,yogurt
+756,margarine
+756,whipped/sour cream
+756,whole milk
+756,soda
+757,pastry
+757,rolls/buns
+757,tropical fruit
+757,bottled water
+757,coffee
+757,sausage
+757,margarine
+758,coffee
+758,pastry
+758,pork
+759,pastry
+759,root vegetables
+759,tropical fruit
+759,yogurt
+759,pip fruit
+759,whole milk
+759,flour
+759,bottled beer
+760,yogurt
+760,whole milk
+760,sausage
+760,tropical fruit
+761,yogurt
+761,whole milk
+761,tropical fruit
+761,flour
+762,pastry
+762,bottled water
+762,coffee
+762,canned beer
+762,flour
+762,bottled beer
+763,pastry
+763,coffee
+763,sausage
+763,shopping bags
+763,soda
+763,domestic eggs
+764,root vegetables
+764,tropical fruit
+764,other vegetables
+764,bottled water
+764,curd
+764,margarine
+764,chicken
+765,yogurt
+765,whole milk
+765,citrus fruit
+765,tropical fruit
+766,pastry
+766,rolls/buns
+766,tropical fruit
+766,yogurt
+766,whole milk
+766,soda
+767,rolls/buns
+767,flour
+767,bottled water
+767,domestic eggs
+768,pastry
+768,root vegetables
+768,other vegetables
+769,tropical fruit
+769,ice cream
+769,canned beer
+769,yogurt
+769,margarine
+769,whipped/sour cream
+769,whole milk
+770,pastry
+770,other vegetables
+770,tropical fruit
+770,bottled water
+770,yogurt
+770,whole milk
+770,soda
+771,root vegetables
+771,ice cream
+771,other vegetables
+771,canned beer
+772,citrus fruit
+772,tropical fruit
+772,curd
+772,yogurt
+772,pip fruit
+772,whole milk
+772,soda
+772,domestic eggs
+773,other vegetables
+773,root vegetables
+773,yogurt
+773,pork
+773,whipped/sour cream
+773,domestic eggs
+774,rolls/buns
+774,citrus fruit
+774,root vegetables
+774,other vegetables
+774,curd
+774,pork
+775,root vegetables
+775,other vegetables
+775,bottled water
+775,whole milk
+775,soda
+776,coffee
+776,pastry
+776,whipped/sour cream
+777,root vegetables
+777,other vegetables
+777,beef
+777,shopping bags
+777,whipped/sour cream
+778,rolls/buns
+778,root vegetables
+778,other vegetables
+778,bottled water
+778,shopping bags
+778,pip fruit
+778,margarine
+778,domestic eggs
+779,other vegetables
+779,tropical fruit
+779,bottled water
+779,sausage
+779,yogurt
+779,whole milk
+779,bottled beer
+780,tropical fruit
+780,chocolate
+780,yogurt
+780,pip fruit
+780,pork
+780,whole milk
+781,rolls/buns
+781,root vegetables
+781,other vegetables
+781,beef
+781,sausage
+781,curd
+781,soda
+781,domestic eggs
+782,pastry
+782,other vegetables
+782,tropical fruit
+782,coffee
+782,shopping bags
+782,pork
+782,domestic eggs
+783,pastry
+783,chocolate
+783,coffee
+783,curd
+783,whipped/sour cream
+783,domestic eggs
+784,rolls/buns
+784,citrus fruit
+784,tropical fruit
+784,ice cream
+784,yogurt
+784,shopping bags
+784,whole milk
+785,chocolate
+785,tropical fruit
+785,coffee
+785,beef
+785,curd
+785,yogurt
+785,frozen vegetables
+785,whole milk
+786,root vegetables
+786,tropical fruit
+786,bottled water
+786,beef
+786,yogurt
+786,whole milk
+787,curd
+787,root vegetables
+787,other vegetables
+788,pastry
+788,coffee
+788,yogurt
+788,pip fruit
+788,pork
+788,flour
+789,root vegetables
+789,rolls/buns
+789,other vegetables
+790,pastry
+790,root vegetables
+790,other vegetables
+790,frozen vegetables
+790,pip fruit
+790,domestic eggs
+791,coffee
+791,pastry
+791,beef
+792,tropical fruit
+792,beef
+792,canned beer
+792,yogurt
+792,frozen vegetables
+792,whole milk
+792,soda
+793,pastry
+793,chocolate
+793,citrus fruit
+793,coffee
+793,beef
+793,chicken
+793,soda
+794,shopping bags
+794,pip fruit
+794,canned beer
+795,other vegetables
+795,root vegetables
+795,bottled water
+795,coffee
+795,pip fruit
+795,whipped/sour cream
+796,other vegetables
+796,root vegetables
+796,coffee
+796,ice cream
+796,curd
+796,shopping bags
+797,pastry
+797,other vegetables
+797,tropical fruit
+797,coffee
+797,ice cream
+798,whole milk
+798,pastry
+798,sausage
+798,coffee
+799,root vegetables
+799,citrus fruit
+799,other vegetables
+799,pip fruit
+799,pork
+800,root vegetables
+800,tropical fruit
+800,citrus fruit
+800,other vegetables
+800,flour
+800,curd
+800,yogurt
+800,soda
+801,other vegetables
+801,root vegetables
+801,canned beer
+801,pip fruit
+801,flour
+802,root vegetables
+802,other vegetables
+803,pastry
+803,coffee
+803,frozen vegetables
+803,whipped/sour cream
+803,chicken
+803,flour
+804,coffee
+804,pastry
+804,frozen vegetables
+805,coffee
+805,pastry
+805,citrus fruit
+806,tropical fruit
+806,chocolate
+806,yogurt
+806,frozen vegetables
+806,whole milk
+806,chicken
+807,coffee
+807,pastry
+807,root vegetables
+807,pork
+808,other vegetables
+808,tropical fruit
+808,yogurt
+808,whole milk
+808,bottled beer
+809,root vegetables
+809,ice cream
+809,other vegetables
+809,pip fruit
+810,shopping bags
+810,frozen vegetables
+810,soda
+810,margarine
+811,root vegetables
+811,sausage
+811,other vegetables
+811,whipped/sour cream
+812,root vegetables
+812,chocolate
+812,other vegetables
+812,whipped/sour cream
+813,pastry
+813,bottled water
+813,coffee
+813,pip fruit
+813,pork
+814,pastry
+814,rolls/buns
+814,citrus fruit
+814,other vegetables
+814,bottled water
+814,coffee
+814,shopping bags
+814,whole milk
+815,yogurt
+815,whole milk
+815,tropical fruit
+815,margarine
+816,root vegetables
+816,pip fruit
+816,other vegetables
+816,margarine
+817,chicken
+818,pastry
+818,bottled water
+818,coffee
+818,yogurt
+818,margarine
+818,whipped/sour cream
+818,whole milk
+819,coffee
+819,pastry
+819,pip fruit
+820,root vegetables
+820,other vegetables
+820,ice cream
+820,pip fruit
+820,margarine
+821,root vegetables
+821,other vegetables
+821,sausage
+821,pip fruit
+821,bottled beer
+822,chocolate
+822,tropical fruit
+822,coffee
+822,yogurt
+822,shopping bags
+822,frozen vegetables
+822,pork
+822,whole milk
+822,soda
+823,citrus fruit
+823,tropical fruit
+823,coffee
+823,sausage
+823,yogurt
+823,margarine
+823,pork
+823,whole milk
+823,domestic eggs
+824,yogurt
+824,whole milk
+824,tropical fruit
+824,whipped/sour cream
+825,pastry
+825,tropical fruit
+825,yogurt
+825,pip fruit
+825,margarine
+825,whole milk
+826,root vegetables
+826,citrus fruit
+826,tropical fruit
+826,yogurt
+826,frozen vegetables
+826,margarine
+826,whole milk
+826,chicken
+827,coffee
+827,pastry
+827,beef
+828,pastry
+828,tropical fruit
+828,curd
+828,shopping bags
+828,yogurt
+828,whole milk
+828,flour
+829,root vegetables
+829,citrus fruit
+829,other vegetables
+829,canned beer
+829,shopping bags
+829,pip fruit
+830,coffee
+830,pastry
+830,chocolate
+831,pastry
+831,root vegetables
+831,tropical fruit
+831,ice cream
+831,yogurt
+831,pork
+831,whole milk
+831,flour
+832,root vegetables
+832,other vegetables
+832,beef
+832,sausage
+832,curd
+832,margarine
+832,whipped/sour cream
+833,curd
+833,pastry
+833,coffee
+833,pork
+834,other vegetables
+834,root vegetables
+834,citrus fruit
+834,soda
+835,bottled water
+835,beef
+835,pip fruit
+835,chicken
+835,flour
+835,domestic eggs
+836,root vegetables
+836,rolls/buns
+836,tropical fruit
+836,other vegetables
+836,margarine
+837,pastry
+837,root vegetables
+837,citrus fruit
+837,other vegetables
+837,beef
+837,sausage
+837,canned beer
+837,pip fruit
+838,root vegetables
+838,other vegetables
+838,margarine
+838,whipped/sour cream
+838,soda
+839,pastry
+839,root vegetables
+839,rolls/buns
+839,coffee
+839,frozen vegetables
+839,whipped/sour cream
+839,soda
+840,pastry
+840,other vegetables
+840,citrus fruit
+840,coffee
+840,canned beer
+840,frozen vegetables
+841,yogurt
+841,whole milk
+841,root vegetables
+841,tropical fruit
+842,pastry
+842,bottled water
+842,coffee
+842,ice cream
+842,yogurt
+842,bottled beer
+843,pastry
+843,other vegetables
+843,tropical fruit
+843,bottled water
+843,yogurt
+843,margarine
+843,whole milk
+844,chicken
+844,root vegetables
+844,other vegetables
+844,bottled water
+845,coffee
+845,pastry
+845,beef
+845,whipped/sour cream
+846,yogurt
+846,root vegetables
+846,other vegetables
+847,other vegetables
+847,tropical fruit
+847,canned beer
+847,yogurt
+847,shopping bags
+847,whipped/sour cream
+847,whole milk
+847,domestic eggs
+848,whole milk
+848,pastry
+848,coffee
+848,chicken
+849,whole milk
+849,yogurt
+849,tropical fruit
+849,curd
+850,root vegetables
+850,tropical fruit
+850,citrus fruit
+850,other vegetables
+850,sausage
+850,ice cream
+850,yogurt
+850,soda
+851,rolls/buns
+851,citrus fruit
+851,other vegetables
+851,bottled water
+851,tropical fruit
+851,yogurt
+851,pork
+851,whole milk
+852,other vegetables
+852,root vegetables
+852,frozen vegetables
+852,flour
+852,bottled beer
+853,tropical fruit
+853,canned beer
+853,curd
+853,yogurt
+853,whole milk
+854,root vegetables
+854,chicken
+854,sausage
+854,bottled water
+855,whole milk
+855,yogurt
+855,tropical fruit
+855,flour
+856,root vegetables
+856,chocolate
+856,other vegetables
+857,coffee
+857,pastry
+857,sausage
+858,coffee
+858,shopping bags
+858,pastry
+859,tropical fruit
+859,coffee
+859,yogurt
+859,whole milk
+859,chicken
+859,domestic eggs
+860,curd
+860,whole milk
+860,yogurt
+860,tropical fruit
+861,other vegetables
+862,tropical fruit
+862,yogurt
+862,shopping bags
+862,whole milk
+862,soda
+862,bottled beer
+862,domestic eggs
+863,root vegetables
+863,tropical fruit
+863,ice cream
+863,yogurt
+863,curd
+863,margarine
+863,whole milk
+864,tropical fruit
+864,coffee
+864,ice cream
+864,curd
+864,yogurt
+864,frozen vegetables
+864,pip fruit
+864,whole milk
+864,soda
+865,coffee
+865,pastry
+865,frozen vegetables
+866,yogurt
+866,whole milk
+866,citrus fruit
+866,tropical fruit
+867,yogurt
+867,whole milk
+867,tropical fruit
+867,whipped/sour cream
+868,coffee
+868,chicken
+868,pip fruit
+868,pastry
+869,root vegetables
+869,sausage
+869,ice cream
+869,other vegetables
+870,root vegetables
+870,other vegetables
+870,domestic eggs
+871,tropical fruit
+871,ice cream
+871,yogurt
+871,whipped/sour cream
+871,whole milk
+872,whole milk
+873,root vegetables
+873,other vegetables
+873,pork
+874,rolls/buns
+874,tropical fruit
+874,yogurt
+874,frozen vegetables
+874,whole milk
+874,chicken
+875,tropical fruit
+875,citrus fruit
+875,yogurt
+875,pip fruit
+875,margarine
+875,whole milk
+875,soda
+875,bottled beer
+876,coffee
+876,pastry
+876,soda
+877,root vegetables
+877,citrus fruit
+877,other vegetables
+878,pastry
+878,other vegetables
+878,tropical fruit
+878,flour
+878,canned beer
+878,yogurt
+878,whole milk
+878,chicken
+878,soda
+879,tropical fruit
+879,curd
+879,yogurt
+879,margarine
+879,whole milk
+880,coffee
+880,pastry
+880,pip fruit
+880,bottled beer
+881,coffee
+881,pastry
+881,sausage
+882,shopping bags
+882,root vegetables
+882,other vegetables
+882,soda
+883,pastry
+883,coffee
+883,ice cream
+883,shopping bags
+883,pip fruit
+883,pork
+884,tropical fruit
+884,bottled water
+884,beef
+884,yogurt
+884,margarine
+884,whole milk
+884,soda
+885,pastry
+885,other vegetables
+885,chocolate
+885,bottled water
+885,coffee
+885,canned beer
+885,whipped/sour cream
+885,soda
+886,root vegetables
+886,other vegetables
+886,bottled water
+886,coffee
+886,sausage
+886,shopping bags
+886,chicken
+886,bottled beer
+887,root vegetables
+887,other vegetables
+887,flour
+887,canned beer
+887,yogurt
+887,pork
+887,whipped/sour cream
+887,soda
+888,pip fruit
+889,coffee
+889,pastry
+889,ice cream
+890,pastry
+890,chocolate
+890,tropical fruit
+890,coffee
+890,curd
+890,chicken
+890,flour
+891,coffee
+891,ice cream
+891,canned beer
+891,frozen vegetables
+891,soda
+892,sausage
+892,whipped/sour cream
+893,other vegetables
+893,tropical fruit
+893,coffee
+893,yogurt
+893,shopping bags
+893,pork
+893,whole milk
+893,domestic eggs
+894,coffee
+894,pastry
+894,frozen vegetables
+894,whipped/sour cream
+895,root vegetables
+895,chicken
+895,rolls/buns
+895,other vegetables
+896,pastry
+896,tropical fruit
+896,yogurt
+896,pip fruit
+896,whole milk
+897,root vegetables
+897,other vegetables
+897,margarine
+897,domestic eggs
+898,root vegetables
+898,rolls/buns
+898,other vegetables
+898,bottled beer
+899,pastry
+899,rolls/buns
+899,whipped/sour cream
+899,soda
+899,bottled beer
+900,other vegetables
+900,root vegetables
+900,canned beer
+900,shopping bags
+900,margarine
+900,whole milk
+900,soda
+901,yogurt
+901,whole milk
+901,tropical fruit
+901,pork
+902,citrus fruit
+902,tropical fruit
+902,coffee
+902,yogurt
+902,frozen vegetables
+902,margarine
+902,whole milk
+902,domestic eggs
+903,pastry
+903,other vegetables
+903,tropical fruit
+903,coffee
+903,sausage
+903,pork
+903,bottled beer
+904,root vegetables
+904,other vegetables
+904,coffee
+904,chicken
+904,domestic eggs
+905,sausage
+905,ice cream
+905,curd
+905,chicken
+905,soda
+905,bottled beer
+906,pastry
+906,root vegetables
+906,other vegetables
+907,citrus fruit
+907,tropical fruit
+907,beef
+907,sausage
+907,ice cream
+907,yogurt
+907,frozen vegetables
+907,whole milk
+907,domestic eggs
+908,yogurt
+908,pastry
+908,coffee
+908,whipped/sour cream
+909,root vegetables
+909,tropical fruit
+909,flour
+909,coffee
+909,canned beer
+909,yogurt
+909,pip fruit
+909,whole milk
+909,soda
+910,root vegetables
+910,tropical fruit
+910,beef
+910,yogurt
+910,pork
+910,whole milk
+910,bottled beer
+911,tropical fruit
+911,canned beer
+911,yogurt
+911,whole milk
+911,chicken
+911,soda
+912,root vegetables
+912,chocolate
+912,other vegetables
+912,curd
+912,pork
+912,chicken
+912,soda
+912,bottled beer
+913,tropical fruit
+913,yogurt
+913,frozen vegetables
+913,whipped/sour cream
+913,whole milk
+913,flour
+914,pastry
+914,chocolate
+914,coffee
+914,frozen vegetables
+914,pork
+914,whipped/sour cream
+915,tropical fruit
+915,chocolate
+915,ice cream
+915,yogurt
+915,whole milk
+916,shopping bags
+916,soda
+917,pastry
+917,coffee
+917,canned beer
+917,shopping bags
+917,frozen vegetables
+918,shopping bags
+918,pip fruit
+919,tropical fruit
+919,beef
+919,yogurt
+919,whole milk
+919,bottled beer
+920,pastry
+920,citrus fruit
+920,coffee
+920,ice cream
+920,frozen vegetables
+920,pork
+920,flour
+921,other vegetables
+921,root vegetables
+921,ice cream
+921,flour
+921,domestic eggs
+922,coffee
+922,pastry
+922,root vegetables
+923,root vegetables
+923,other vegetables
+923,bottled water
+923,sausage
+923,ice cream
+923,curd
+923,yogurt
+923,margarine
+924,pastry
+924,root vegetables
+924,other vegetables
+924,sausage
+924,ice cream
+924,margarine
+924,chicken
+924,soda
+925,pastry
+925,chocolate
+925,coffee
+925,ice cream
+925,canned beer
+925,curd
+925,flour
+926,citrus fruit
+926,tropical fruit
+926,beef
+926,canned beer
+926,yogurt
+926,frozen vegetables
+926,whole milk
+927,other vegetables
+927,tropical fruit
+927,root vegetables
+927,yogurt
+927,curd
+927,whole milk
+928,citrus fruit
+928,tropical fruit
+928,curd
+928,yogurt
+928,whole milk
+929,coffee
+929,pastry
+929,ice cream
+930,tropical fruit
+930,yogurt
+930,whole milk
+930,chicken
+930,domestic eggs
+931,root vegetables
+931,other vegetables
+931,coffee
+931,soda
+931,curd
+931,flour
+932,root vegetables
+932,other vegetables
+932,flour
+932,margarine
+933,coffee
+933,pastry
+933,beef
+933,frozen vegetables
+934,other vegetables
+934,citrus fruit
+934,ice cream
+934,canned beer
+934,curd
+934,shopping bags
+935,pastry
+935,other vegetables
+935,tropical fruit
+935,yogurt
+935,pip fruit
+935,whole milk
+935,flour
+935,domestic eggs
+936,pastry
+936,tropical fruit
+936,coffee
+936,ice cream
+936,margarine
+936,pork
+937,pastry
+937,chocolate
+937,coffee
+937,chicken
+937,domestic eggs
+938,chicken
+938,flour
+939,tropical fruit
+939,bottled water
+939,curd
+939,yogurt
+939,whole milk
+939,bottled beer
+940,tropical fruit
+940,yogurt
+940,frozen vegetables
+940,whole milk
+940,flour
+941,yogurt
+941,whole milk
+941,tropical fruit
+941,canned beer
+942,pastry
+942,chocolate
+942,bottled water
+942,coffee
+942,yogurt
+943,pastry
+943,root vegetables
+943,other vegetables
+944,yogurt
+944,other vegetables
+945,other vegetables
+945,coffee
+945,pork
+945,margarine
+945,chicken
+946,chocolate
+946,tropical fruit
+946,beef
+946,sausage
+946,yogurt
+946,whole milk
+946,domestic eggs
+947,pastry
+947,rolls/buns
+947,tropical fruit
+947,root vegetables
+947,bottled water
+947,other vegetables
+947,beef
+947,frozen vegetables
+948,rolls/buns
+948,tropical fruit
+948,sausage
+948,yogurt
+948,shopping bags
+948,whole milk
+948,domestic eggs
+949,pastry
+949,tropical fruit
+949,curd
+949,yogurt
+949,whole milk
+950,coffee
+950,chicken
+950,root vegetables
+950,other vegetables
+951,margarine
+951,pork
+951,whole milk
+951,chicken
+951,soda
+952,coffee
+952,other vegetables
+952,tropical fruit
+952,margarine
+953,root vegetables
+953,other vegetables
+953,beef
+953,shopping bags
+953,soda
+954,pastry
+954,citrus fruit
+954,coffee
+954,frozen vegetables
+954,pork
+954,whole milk
+954,flour
+955,other vegetables
+955,tropical fruit
+955,beef
+955,yogurt
+955,frozen vegetables
+955,whipped/sour cream
+955,whole milk
+955,bottled beer
+956,pastry
+956,rolls/buns
+956,root vegetables
+956,bottled water
+956,frozen vegetables
+956,soda
+957,root vegetables
+957,rolls/buns
+957,margarine
+957,whole milk
+957,domestic eggs
+958,curd
+958,pastry
+958,coffee
+958,canned beer
+959,coffee
+959,pastry
+959,pork
+959,domestic eggs
+960,rolls/buns
+960,canned beer
+960,pork
+960,margarine
+960,chicken
+960,flour
+961,coffee
+961,pastry
+961,bottled beer
+962,yogurt
+962,whole milk
+962,rolls/buns
+962,tropical fruit
+963,root vegetables
+963,beef
+963,pip fruit
+963,other vegetables
+964,root vegetables
+964,tropical fruit
+964,other vegetables
+964,canned beer
+964,shopping bags
+964,pip fruit
+964,pork
+965,whole milk
+965,pastry
+965,shopping bags
+965,canned beer
+966,pastry
+966,rolls/buns
+966,coffee
+966,margarine
+966,whole milk
+966,flour
+967,rolls/buns
+967,other vegetables
+967,tropical fruit
+967,sausage
+967,ice cream
+967,yogurt
+967,frozen vegetables
+967,whole milk
+968,rolls/buns
+968,citrus fruit
+968,root vegetables
+968,other vegetables
+968,coffee
+968,shopping bags
+968,chicken
+968,bottled beer
+969,pastry
+969,tropical fruit
+969,bottled water
+969,coffee
+969,yogurt
+969,whipped/sour cream
+969,whole milk
+969,domestic eggs
+970,pastry
+970,citrus fruit
+970,coffee
+970,beef
+970,yogurt
+970,curd
+970,margarine
+971,other vegetables
+971,tropical fruit
+971,sausage
+971,yogurt
+971,whole milk
+971,soda
+971,domestic eggs
+972,pastry
+972,root vegetables
+972,rolls/buns
+972,citrus fruit
+972,coffee
+972,shopping bags
+972,domestic eggs
+973,root vegetables
+973,tropical fruit
+973,sausage
+973,canned beer
+973,yogurt
+973,frozen vegetables
+973,margarine
+973,whole milk
+974,tropical fruit
+974,coffee
+974,yogurt
+974,pork
+974,whole milk
+975,bottled water
+976,other vegetables
+976,root vegetables
+976,margarine
+976,chicken
+976,bottled beer
+976,domestic eggs
+977,rolls/buns
+977,tropical fruit
+977,curd
+977,yogurt
+977,pip fruit
+977,whole milk
+978,pastry
+978,chocolate
+978,sausage
+978,yogurt
+978,curd
+978,whipped/sour cream
+979,root vegetables
+979,citrus fruit
+979,other vegetables
+980,pastry
+980,root vegetables
+980,other vegetables
+980,whipped/sour cream
+981,root vegetables
+981,citrus fruit
+981,chocolate
+981,other vegetables
+981,ice cream
+981,curd
+981,yogurt
+982,pastry
+982,tropical fruit
+982,beef
+982,canned beer
+982,yogurt
+982,whole milk
+983,pastry
+983,tropical fruit
+983,coffee
+983,beef
+983,ice cream
+984,yogurt
+984,sausage
+984,pip fruit
+984,pork
+985,pastry
+985,coffee
+985,sausage
+985,whipped/sour cream
+985,bottled beer
+986,root vegetables
+986,other vegetables
+986,bottled water
+986,margarine
+986,soda
+986,domestic eggs
+987,tropical fruit
+987,yogurt
+987,pork
+987,whole milk
+987,domestic eggs
+988,rolls/buns
+988,root vegetables
+988,other vegetables
+988,frozen vegetables
+988,margarine
+988,pork
+988,whole milk
+988,flour
+989,chicken
+989,root vegetables
+989,chocolate
+989,other vegetables
+990,root vegetables
+990,other vegetables
+990,yogurt
+990,margarine
+990,whipped/sour cream
+990,chicken
+990,domestic eggs
+991,coffee
+991,chicken
+991,chocolate
+991,pastry
+992,root vegetables
+992,other vegetables
+992,yogurt
+992,frozen vegetables
+992,bottled beer
+993,tropical fruit
+993,sausage
+993,curd
+993,yogurt
+993,frozen vegetables
+993,whole milk
+994,root vegetables
+994,other vegetables
+994,bottled water
+994,curd
+994,yogurt
+994,frozen vegetables
+994,chicken
+995,curd
+995,pastry
+995,chocolate
+995,coffee
+996,flour
+996,whipped/sour cream
+997,coffee
+997,pastry
+997,tropical fruit
+998,root vegetables
+998,rolls/buns
+998,pip fruit
+998,other vegetables
+999,curd
+999,whole milk
+999,yogurt
+999,tropical fruit
+1000,pastry
+1000,coffee
+1000,shopping bags
+1000,whipped/sour cream
+1000,bottled beer
